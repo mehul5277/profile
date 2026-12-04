@@ -1,7 +1,14 @@
 import { Component, ElementRef, HostListener, Input, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
-import { SERVICE_MEGA_MENU_CALLOUT, SERVICE_MEGA_MENU_GROUPS, ServiceMegaMenuCallout, ServiceMegaMenuGroup } from './../../metadata/service-mega-menu.data';
+import {
+  SERVICE_MEGA_MENU_CALLOUT,
+  SERVICE_MEGA_MENU_CONFIG,
+  SERVICE_MEGA_MENU_GROUPS,
+  ServiceMegaMenuCallout,
+  ServiceMegaMenuConfig,
+  ServiceMegaMenuGroup
+} from './../../metadata/service-mega-menu.model';
 
 @Component({
   selector: 'app-service-mega-menu',
@@ -13,6 +20,7 @@ import { SERVICE_MEGA_MENU_CALLOUT, SERVICE_MEGA_MENU_GROUPS, ServiceMegaMenuCal
 export class ServiceMegaMenuComponent {
   private readonly elementRef = inject(ElementRef<HTMLElement>);
 
+  @Input() config: ServiceMegaMenuConfig = SERVICE_MEGA_MENU_CONFIG;
   @Input() callout: ServiceMegaMenuCallout = SERVICE_MEGA_MENU_CALLOUT;
 
   readonly groups: ServiceMegaMenuGroup[] = SERVICE_MEGA_MENU_GROUPS;
