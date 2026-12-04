@@ -6,6 +6,8 @@ import { AuthService } from '../../auth/auth.service';
 import { ThemeMode, ThemeService } from '../../services/theme.service';
 import { PreventCloseDirective } from '../../shared/directives/prevent-close.directive';
 import { MatIconModule } from '@angular/material/icon';
+import { ServiceMegaMenuComponent } from '../components/service-mega-menu/service-mega-menu.component';
+import { SolutionMegaMenuComponent } from '../components/solution-mega-menu/solution-mega-menu.component';
 
 interface MegaMenuData {
   category: string;
@@ -22,7 +24,11 @@ interface Service {
 @Component({
   selector: 'app-public-navbar',
   standalone: true,
-  imports: [RouterLink, CommonModule, MatIconModule, PreventCloseDirective, RouterLinkActive],
+  imports: [
+    RouterLink, CommonModule, MatIconModule, PreventCloseDirective,
+    RouterLinkActive, SolutionMegaMenuComponent,
+    ServiceMegaMenuComponent
+],
   templateUrl: './public-navbar.component.html',
   styleUrl: './public-navbar.component.scss'
 })
