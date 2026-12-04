@@ -1,30 +1,65 @@
 <li class="nav-item dropdown position-static" (mouseenter)="setOpen(true)" (mouseleave)="setOpen(false)">
+
     <a class="nav-link dropdown-toggle d-inline-flex align-items-center gap-1" href="javascript:void(0)" role="button" [attr.aria-expanded]="isOpen" (click)="toggle($event)">
-        <span>Services Axx</span>
+        <span>Services 1</span>
     </a>
+
     <div class="dropdown-menu w-100 border-0 rounded-0 mt-0 service-mega-menu-panel" [class.show]="isOpen">
         <div class="container">
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+            <div class="row g-4 align-items-start">
 
-                <div class="col" *ngFor="let group of groups">
-                    <div class="service-mega-group-header">
-                        <span class="material-symbols-outlined service-mega-group-symbol" aria-hidden="true">
-                            {{ group.symbol }}
-                        </span>
-                        <h6 class="service-mega-group-title">{{ group.title }}</h6>
-                    </div>
-
-                    <ul class="service-mega-item-list">
-                        <li *ngFor="let item of group.items">
-                            <a [routerLink]="item.route" (click)="close()" class="service-mega-item-link">
-                                <span class="material-symbols-outlined service-mega-arrow-symbol" aria-hidden="true">
-                                    {{ item.symbol || 'start_tab' }}
+                <!-- Left / Main Columns: Service Categories -->
+                <div class="col-12 col-lg-9">
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+                        @for (group of groups; track group.title) {
+                        <div class="col">
+                            <div class="service-mega-group-header">
+                                <span class="material-symbols-outlined service-mega-group-symbol" aria-hidden="true">
+                                    {{ group.symbol }}
                                 </span>
-                                <span>{{ item.label }}</span>
-                            </a>
-                        </li>
-                    </ul>
+                                <h6 class="service-mega-group-title">{{ group.title }}</h6>
+                            </div>
+
+                            <ul class="service-mega-item-list">
+                                @for (item of group.items; track item.route) {
+                                <li>
+                                    <a [routerLink]="item.route" (click)="close()" class="service-mega-item-link">
+                                        <span class="material-symbols-outlined service-mega-arrow-symbol" aria-hidden="true">
+                                            {{ item.symbol || 'start_tab' }}
+                                        </span>
+                                        <span>{{ item.label }}</span>
+                                    </a>
+                                </li>
+                                }
+                            </ul>
+                        </div>
+                        }
+                    </div>
                 </div>
+
+                <!-- Right Column: Callout Card -->
+                @if (callout; as activeCallout) {
+                <div class="col-12 col-lg-3">
+                    <aside class="service-mega-callout-card" aria-label="Featured service callout">
+                        <div class="service-mega-callout-top">
+                            <span class="service-mega-callout-badge">{{ activeCallout.badge }}</span>
+                            <span class="material-symbols-outlined service-mega-callout-symbol" aria-hidden="true">
+                                {{ activeCallout.symbol }}
+                            </span>
+                        </div>
+
+                        <h6 class="service-mega-callout-title">{{ activeCallout.title }}</h6>
+                        <p class="service-mega-callout-desc">{{ activeCallout.description }}</p>
+
+                        <a [routerLink]="activeCallout.ctaRoute" (click)="close()" class="btn btn-primary service-mega-callout-cta">
+                            <span>{{ activeCallout.ctaLabel }}</span>
+                            <span class="material-symbols-outlined service-mega-cta-symbol" aria-hidden="true">
+                                {{ activeCallout.ctaSymbol || 'arrow_forward' }}
+                            </span>
+                        </a>
+                    </aside>
+                </div>
+                }
 
             </div>
         </div>
