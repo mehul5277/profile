@@ -1,8 +1,7 @@
-import { Component, ElementRef, HostListener, Input, inject } from '@angular/core';
+import { Component, ElementRef, HostListener, Input, OnDestroy, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
 import { MegaMenuConfig } from '../../metadata/mega-menu.model';
-
 
 @Component({
   selector: 'app-mega-menu',
@@ -11,8 +10,9 @@ import { MegaMenuConfig } from '../../metadata/mega-menu.model';
   templateUrl: './mega-menu.component.html',
   styleUrls: ['./mega-menu.component.scss']
 })
-export class MegaMenuComponent {
+export class MegaMenuComponent implements OnDestroy {
   private readonly elementRef = inject(ElementRef<HTMLElement>);
+  private leaveTimer: ReturnType<typeof setTimeout> | null = null;
 
   @Input({ required: true }) config!: MegaMenuConfig;
 
@@ -41,28 +41,54 @@ export class MegaMenuComponent {
     }
   }
 
-  setOpen(state: boolean): void {
-    this.isOpen = state;
+  onMouseEnter(): void {
+    this.clearLeaveTimer();
+    this.isOpen = true;
   }
 
-  toggle(event?: Event): void {
-    event?.preventDefault();
+  onMouseLeave(): void {
+    this.clearLeaveTimer();
+    this.leaveTimer = setTimeout(() => {
+      this.isOpen = false;
+    }, 120);
+  }
+
+  toggle(event: Event): void {
+    event.preventDefault();
+    event.stopPropagation();
+    this.clearLeaveTimer();
     this.isOpen = !this.isOpen;
   }
 
   close(): void {
+    this.clearLeaveTimer();
     this.isOpen = false;
   }
 
   @HostListener('document:click', ['$event'])
   onDocumentClick(event: MouseEvent): void {
-    if (!this.elementRef.nativeElement.contains(event.target)) {
-      this.isOpen = false;
+    if (!this.isOpen) {
+      return;
+    }
+    const target = event.target as Node | null;
+    if (target && !this.elementRef.nativeElement.contains(target)) {
+      this.close();
     }
   }
 
   @HostListener('document:keydown.escape')
   onEscape(): void {
-    this.isOpen = false;
+    this.close();
+  }
+
+  ngOnDestroy(): void {
+    this.clearLeaveTimer();
+  }
+
+  private clearLeaveTimer(): void {
+    if (this.leaveTimer !== null) {
+      clearTimeout(this.leaveTimer);
+      this.leaveTimer = null;
+    }
   }
 }

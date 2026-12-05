@@ -1,76 +1,94 @@
 {
-    "label": "Solutions",
-    "symbol": "hub",
-    "columns": 3,
-    "groups": [
+  "label": "Solutions",
+  "symbol": "hub",
+  "columns": 3,
+  "groups": [
+    {
+      "title": "AI & Commerce",
+      "symbol": "auto_awesome",
+      "symbolColor": "#2563eb",
+      "items": [
         {
-            "title": "AI & Commerce",
-            "symbol": "auto_awesome",
-            "items": [
-                {
-                    "label": "JIXO AI",
-                    "description": "Autonomous agents & intelligent workflows",
-                    "route": "/solutions/jixo-ai",
-                    "symbol": "memory"
-                },
-                {
-                    "label": "Storefront",
-                    "description": "Digital commerce & customer portals",
-                    "route": "/solutions/storefront",
-                    "symbol": "storefront"
-                }
-            ]
+          "label": "JIXO AI",
+          "description": "Autonomous agents & intelligent workflows",
+          "route": "/solutions/jixo-ai",
+          "symbol": "memory",
+          "symbolColor": "#2563eb",
+          "symbolBg": "rgba(37, 99, 235, 0.1)"
         },
         {
-            "title": "Operations & Agency",
-            "symbol": "work",
-            "items": [
-                {
-                    "label": "Agency",
-                    "description": "Multi-client delivery & team operations",
-                    "route": "/solutions/agency",
-                    "symbol": "apartment"
-                },
-                {
-                    "label": "TRS",
-                    "description": "Timeline tracking & structured reporting",
-                    "route": "/solutions/trs",
-                    "symbol": "view_timeline"
-                },
-                {
-                    "label": "Inventory",
-                    "description": "Shared asset & stock coordination",
-                    "route": "/solutions/inventory",
-                    "symbol": "inventory_2"
-                }
-            ]
-        },
-        {
-            "title": "Documents & Branding",
-            "symbol": "verified",
-            "items": [
-                {
-                    "label": "Agreement",
-                    "description": "Contract sharing & approval flows",
-                    "route": "/solutions/agreement",
-                    "symbol": "description"
-                },
-                {
-                    "label": "Stamp Logo",
-                    "description": "Verified brand marks & seal assets",
-                    "route": "/solutions/stamp-logo",
-                    "symbol": "award_star"
-                }
-            ]
+          "label": "Storefront",
+          "description": "Digital commerce & customer portals",
+          "route": "/solutions/storefront",
+          "symbol": "storefront",
+          "symbolColor": "#0d9488",
+          "symbolBg": "rgba(13, 148, 136, 0.1)"
         }
-    ],
-    "callout": {
-        "badge": "Enterprise Suite",
-        "symbol": "rocket_launch",
-        "title": "Explore All Solutions",
-        "description": "Connect AI automation, commerce, and shared workflows in one stack.",
-        "ctaLabel": "View All Solutions",
-        "ctaRoute": "/solutions",
-        "ctaSymbol": "arrow_forward"
+      ]
+    },
+    {
+      "title": "Operations & Agency",
+      "symbol": "work",
+      "symbolColor": "#d97706",
+      "items": [
+        {
+          "label": "Agency",
+          "description": "Multi-client delivery & team operations",
+          "route": "/solutions/agency",
+          "symbol": "apartment",
+          "symbolColor": "#7c3aed",
+          "symbolBg": "rgba(124, 58, 237, 0.1)"
+        },
+        {
+          "label": "TRS",
+          "description": "Timeline tracking & structured reporting",
+          "route": "/solutions/trs",
+          "symbol": "view_timeline",
+          "symbolColor": "#d97706",
+          "symbolBg": "rgba(217, 119, 6, 0.1)"
+        },
+        {
+          "label": "Inventory",
+          "description": "Shared asset & stock coordination",
+          "route": "/solutions/inventory",
+          "symbol": "inventory_2",
+          "symbolColor": "#0284c7",
+          "symbolBg": "rgba(2, 132, 199, 0.1)"
+        }
+      ]
+    },
+    {
+      "title": "Documents & Branding",
+      "symbol": "verified",
+      "symbolColor": "#16a34a",
+      "items": [
+        {
+          "label": "Agreement",
+          "description": "Contract sharing & approval flows",
+          "route": "/solutions/agreement",
+          "symbol": "description",
+          "symbolColor": "#4f46e5",
+          "symbolBg": "rgba(79, 70, 229, 0.1)"
+        },
+        {
+          "label": "Stamp Logo",
+          "description": "Verified brand marks & seal assets",
+          "route": "/solutions/stamp-logo",
+          "symbol": "award_star",
+          "symbolColor": "#16a34a",
+          "symbolBg": "rgba(22, 163, 74, 0.1)"
+        }
+      ]
     }
+  ],
+  "callout": {
+    "badge": "Enterprise Suite",
+    "symbol": "rocket_launch",
+    "symbolColor": "#2563eb",
+    "title": "Explore All Solutions",
+    "description": "Connect AI automation, commerce, and shared workflows in one stack.",
+    "ctaLabel": "View All Solutions",
+    "ctaRoute": "/solutions",
+    "ctaSymbol": "arrow_forward"
+  }
 }

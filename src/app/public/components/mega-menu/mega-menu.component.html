@@ -1,7 +1,7 @@
 @if (config) {
-<li class="nav-item dropdown position-static" (mouseenter)="setOpen(true)" (mouseleave)="setOpen(false)">
+<li class="nav-item dropdown position-static" [class.show]="isOpen" (mouseenter)="onMouseEnter()" (mouseleave)="onMouseLeave()">
 
-    <a class="nav-link dropdown-toggle d-inline-flex align-items-center gap-1" href="javascript:void(0)" role="button" [attr.aria-expanded]="isOpen" (click)="toggle($event)">
+    <a class="nav-link dropdown-toggle d-inline-flex align-items-center gap-1" href="javascript:void(0)" role="button" [class.show]="isOpen" [attr.aria-expanded]="isOpen" (click)="toggle($event)">
         @if (config.symbol) {
         <span class="material-symbols-outlined mega-trigger-symbol" aria-hidden="true">
             {{ config.symbol }}
@@ -21,7 +21,7 @@
                         <div class="col">
                             <div class="mega-group-header">
                                 @if (group.symbol) {
-                                <span class="material-symbols-outlined mega-group-symbol" aria-hidden="true">
+                                <span class="material-symbols-outlined mega-group-symbol" [style.color]="group.symbolColor || null" aria-hidden="true">
                                     {{ group.symbol }}
                                 </span>
                                 }
@@ -32,9 +32,12 @@
                                 @for (item of group.items; track item.label) {
                                 <li>
                                     <a [routerLink]="item.route" [queryParams]="item.queryParams" [fragment]="item.fragment" (click)="close()" class="mega-item-link">
-                                        <span class="material-symbols-outlined mega-item-symbol" aria-hidden="true">
-                                            {{ item.symbol || 'arrow_right_alt' }}
+                                        <span class="mega-item-icon-box" [style.color]="item.symbolColor || null" [style.backgroundColor]="item.symbolBg || null" aria-hidden="true">
+                                            <span class="material-symbols-outlined mega-item-symbol">
+                                                {{ item.symbol || 'arrow_right_alt' }}
+                                            </span>
                                         </span>
+
                                         <span class="mega-item-content">
                                             <span class="mega-item-title-row">
                                                 <span class="mega-item-label">{{ item.label }}</span>
@@ -65,7 +68,7 @@
                             <span class="mega-callout-badge">{{ callout.badge }}</span>
                             }
                             @if (callout.symbol) {
-                            <span class="material-symbols-outlined mega-callout-symbol" aria-hidden="true">
+                            <span class="material-symbols-outlined mega-callout-symbol" [style.color]="callout.symbolColor || null" aria-hidden="true">
                                 {{ callout.symbol }}
                             </span>
                             }
@@ -84,7 +87,6 @@
                     </aside>
                 </div>
                 }
-
             </div>
         </div>
     </div>
