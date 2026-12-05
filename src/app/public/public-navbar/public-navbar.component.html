@@ -28,8 +28,12 @@
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav me-auto">
                 <!-- Home Menu -->
-                <app-mega-menu [config]="solutionsConfig" />
-                <app-mega-menu [config]="servicesConfig" />
+                @if (servicesConfig(); as services) {
+                <app-mega-menu [config]="services" />
+                }
+                @if (solutionsConfig(); as solutions) {
+                <app-mega-menu [config]="solutions" />
+                }
                 <app-solution-mega-menu></app-solution-mega-menu>
                 <app-service-mega-menu></app-service-mega-menu>
 

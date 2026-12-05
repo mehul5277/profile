@@ -1,5 +1,9 @@
 [
     "create generic mega menu component with input config",
     "",
-    "Wire both menus to your JSON service catalog"
+    "Wire both menus to your JSON service catalog",
+    "",
+    "Want to go a step further with the JSON catalog?",
+    "Map your existing service catalog JSON schema",
+    "Cache catalog state in localStorage"
 ]

@@ -1,0 +1,76 @@
+{
+    "label": "Solutions",
+    "symbol": "hub",
+    "columns": 3,
+    "groups": [
+        {
+            "title": "AI & Commerce",
+            "symbol": "auto_awesome",
+            "items": [
+                {
+                    "label": "JIXO AI",
+                    "description": "Autonomous agents & intelligent workflows",
+                    "route": "/solutions/jixo-ai",
+                    "symbol": "memory"
+                },
+                {
+                    "label": "Storefront",
+                    "description": "Digital commerce & customer portals",
+                    "route": "/solutions/storefront",
+                    "symbol": "storefront"
+                }
+            ]
+        },
+        {
+            "title": "Operations & Agency",
+            "symbol": "work",
+            "items": [
+                {
+                    "label": "Agency",
+                    "description": "Multi-client delivery & team operations",
+                    "route": "/solutions/agency",
+                    "symbol": "apartment"
+                },
+                {
+                    "label": "TRS",
+                    "description": "Timeline tracking & structured reporting",
+                    "route": "/solutions/trs",
+                    "symbol": "view_timeline"
+                },
+                {
+                    "label": "Inventory",
+                    "description": "Shared asset & stock coordination",
+                    "route": "/solutions/inventory",
+                    "symbol": "inventory_2"
+                }
+            ]
+        },
+        {
+            "title": "Documents & Branding",
+            "symbol": "verified",
+            "items": [
+                {
+                    "label": "Agreement",
+                    "description": "Contract sharing & approval flows",
+                    "route": "/solutions/agreement",
+                    "symbol": "description"
+                },
+                {
+                    "label": "Stamp Logo",
+                    "description": "Verified brand marks & seal assets",
+                    "route": "/solutions/stamp-logo",
+                    "symbol": "award_star"
+                }
+            ]
+        }
+    ],
+    "callout": {
+        "badge": "Enterprise Suite",
+        "symbol": "rocket_launch",
+        "title": "Explore All Solutions",
+        "description": "Connect AI automation, commerce, and shared workflows in one stack.",
+        "ctaLabel": "View All Solutions",
+        "ctaRoute": "/solutions",
+        "ctaSymbol": "arrow_forward"
+    }
+}
