@@ -4,9 +4,19 @@
 @import "node_modules/bootstrap/scss/mixins";
 
 :root {
-    --theme-color: #1e2653;
-    --nav-color: #1e2653;
-    --ticker-bg: #1e2653;
+    // Define your custom CSS variables here
+    // --bg: #020c1b;
+    // --bg-alt: #040e1f;
+    // --surface: #081628;
+    // --surface-2: #0c1d35;
+    // --surface-3: #102440;
+    // --theme-color: #1e2653;
+    // --nav-color: #1e2653;
+    // --ticker-bg: #1e2653;
+
+    --theme-color: #020c1b;
+    --nav-color: #020c1b;
+    --ticker-bg: #020c1b;
     --hero-bg: url('./assets/image/hero-banner-1.webp');
     --dropback-bg-1: url('./assets/image/dropback/banner-bg-1.png');
     --font-family: 'Poppins', sans-serif;
