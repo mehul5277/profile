@@ -27,6 +27,9 @@
         <!-- Collapsible content -->
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav me-auto">
+                <!-- Home Menu -->
+                <app-mega-menu [config]="solutionsConfig" />
+                <app-mega-menu [config]="servicesConfig" />
                 <app-solution-mega-menu></app-solution-mega-menu>
                 <app-service-mega-menu></app-service-mega-menu>
 

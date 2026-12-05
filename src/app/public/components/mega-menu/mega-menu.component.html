@@ -1,0 +1,92 @@
+@if (config) {
+<li class="nav-item dropdown position-static" (mouseenter)="setOpen(true)" (mouseleave)="setOpen(false)">
+
+    <a class="nav-link dropdown-toggle d-inline-flex align-items-center gap-1" href="javascript:void(0)" role="button" [attr.aria-expanded]="isOpen" (click)="toggle($event)">
+        @if (config.symbol) {
+        <span class="material-symbols-outlined mega-trigger-symbol" aria-hidden="true">
+            {{ config.symbol }}
+        </span>
+        }
+        <span>{{ config.label }}</span>
+    </a>
+
+    <div class="dropdown-menu w-100 border-0 rounded-0 mt-0 mega-menu-panel" [ngClass]="config.panelClass || ''" [class.show]="isOpen">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+
+                <!-- Left / Main Area: Category Groups -->
+                <div [ngClass]="groupsColumnClass">
+                    <div [ngClass]="groupGridClass">
+                        @for (group of config.groups; track group.title) {
+                        <div class="col">
+                            <div class="mega-group-header">
+                                @if (group.symbol) {
+                                <span class="material-symbols-outlined mega-group-symbol" aria-hidden="true">
+                                    {{ group.symbol }}
+                                </span>
+                                }
+                                <h6 class="mega-group-title">{{ group.title }}</h6>
+                            </div>
+
+                            <ul class="mega-item-list">
+                                @for (item of group.items; track item.label) {
+                                <li>
+                                    <a [routerLink]="item.route" [queryParams]="item.queryParams" [fragment]="item.fragment" (click)="close()" class="mega-item-link">
+                                        <span class="material-symbols-outlined mega-item-symbol" aria-hidden="true">
+                                            {{ item.symbol || 'arrow_right_alt' }}
+                                        </span>
+                                        <span class="mega-item-content">
+                                            <span class="mega-item-title-row">
+                                                <span class="mega-item-label">{{ item.label }}</span>
+                                                @if (item.badge) {
+                                                <span class="mega-item-badge">{{ item.badge }}</span>
+                                                }
+                                            </span>
+                                            @if (item.description) {
+                                            <span class="mega-item-desc">{{ item.description }}</span>
+                                            }
+                                        </span>
+                                    </a>
+                                </li>
+                                }
+                            </ul>
+                        </div>
+                        }
+                    </div>
+                </div>
+
+                <!-- Right Column: Optional Callout Card -->
+                @if (config.callout; as callout) {
+                <div class="col-12 col-lg-3">
+                    <aside class="mega-callout-card" [attr.aria-label]="callout.title">
+                        @if (callout.badge || callout.symbol) {
+                        <div class="mega-callout-top">
+                            @if (callout.badge) {
+                            <span class="mega-callout-badge">{{ callout.badge }}</span>
+                            }
+                            @if (callout.symbol) {
+                            <span class="material-symbols-outlined mega-callout-symbol" aria-hidden="true">
+                                {{ callout.symbol }}
+                            </span>
+                            }
+                        </div>
+                        }
+
+                        <h6 class="mega-callout-title">{{ callout.title }}</h6>
+                        <p class="mega-callout-desc">{{ callout.description }}</p>
+
+                        <a [routerLink]="callout.ctaRoute" (click)="close()" class="btn btn-primary mega-callout-cta">
+                            <span>{{ callout.ctaLabel }}</span>
+                            <span class="material-symbols-outlined mega-cta-symbol" aria-hidden="true">
+                                {{ callout.ctaSymbol || 'arrow_forward' }}
+                            </span>
+                        </a>
+                    </aside>
+                </div>
+                }
+
+            </div>
+        </div>
+    </div>
+</li>
+}
