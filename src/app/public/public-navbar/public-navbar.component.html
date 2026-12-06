@@ -34,294 +34,24 @@
                 @if (solutionsConfig(); as solutions) {
                 <app-mega-menu [config]="solutions" />
                 }
-                <app-solution-mega-menu></app-solution-mega-menu>
-                <app-service-mega-menu></app-service-mega-menu>
 
-                <!-- SERVICESC 1 (SERVICE 1) RESPONSIVE MEGA DROPDOWN -->
-                <li class="nav-item dropdown position-static">
-                    <a class="nav-link dropdown-toggle fw-medium" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
-                        Servicesc B
-                    </a>
+                @if (industriesConfig(); as industries) {
+                <app-mega-menu [config]="industries" />
+                }
 
-                    <div class="dropdown-menu jixo-mega-menu jixo-services1-menu w-100 mt-0 border-0 shadow-lg rounded-0 py-3 py-lg-4">
-                        <div class="container-fluid px-3 px-lg-4">
-                            <div class="row g-3 g-lg-4">
+                @if (companyConfig(); as company) {
+                <app-mega-menu [config]="company" />
+                }
 
-                                <!-- Digital Engineering -->
-                                <div class="col-6 col-md-4 col-lg-3">
-                                    <h6 class="fw-bold text-dark small mb-2">Digital Engineering</h6>
-                                    <ul class="list-unstyled mb-0">
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-primary">api</span>
-                                                <span class="small">API &amp; Application Development</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-danger">security</span>
-                                                <span class="small">Cyber Security</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-success">deployed_code</span>
-                                                <span class="small">Product Engineering Services</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-info">fact_check</span>
-                                                <span class="small">Quality Engineering &amp; Automation</span>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-warning">palette</span>
-                                                <span class="small">UI/UX Engineering &amp; Modernization</span>
-                                            </a>
-                                        </li>
-                                    </ul>
-                                </div>
-
-                                <!-- AI & Automation -->
-                                <div class="col-6 col-md-4 col-lg-3">
-                                    <h6 class="fw-bold text-dark small mb-2">AI &amp; Automation</h6>
-                                    <ul class="list-unstyled mb-0">
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-primary">psychology</span>
-                                                <span class="small">Responsible AI Consulting</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-info">smart_toy</span>
-                                                <span class="small">GenAI and Autonomous Agents Services</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-success">precision_manufacturing</span>
-                                                <span class="small">AIOps Autonomous Operations</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-secondary">gavel</span>
-                                                <span class="small">AI Governance, Ethics &amp; Compliance Consulting</span>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-primary">memory</span>
-                                                <span class="small">AI and Machine Learning</span>
-                                            </a>
-                                        </li>
-                                    </ul>
-                                </div>
-
-                                <!-- Data -->
-                                <div class="col-6 col-md-4 col-lg-3">
-                                    <h6 class="fw-bold text-dark small mb-2">Data</h6>
-                                    <ul class="list-unstyled mb-0">
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-primary">query_stats</span>
-                                                <span class="small">Data Strategy &amp; Analytics</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-info">database</span>
-                                                <span class="small">Data Engineering</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-success">monitoring</span>
-                                                <span class="small">Advanced Analytics &amp; Business Intelligence</span>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-warning">verified_user</span>
-                                                <span class="small">Data Governance &amp; Compliance</span>
-                                            </a>
-                                        </li>
-                                    </ul>
-                                </div>
-
-                                <!-- Business Process Operations -->
-                                <div class="col-6 col-md-4 col-lg-3">
-                                    <h6 class="fw-bold text-dark small mb-2">Business Process Operations</h6>
-                                    <ul class="list-unstyled mb-0">
-                                        <li>
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-secondary">work</span>
-                                                <span class="small">Professional Services</span>
-                                            </a>
-                                        </li>
-                                    </ul>
-                                </div>
-
-                                <!-- AWS -->
-                                <div class="col-6 col-md-4 col-lg-3">
-                                    <h6 class="fw-bold text-dark small mb-2">AWS</h6>
-                                    <ul class="list-unstyled mb-0">
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-warning">cloud_upload</span>
-                                                <span class="small">Cloud Migration</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-info">settings_b_roll</span>
-                                                <span class="small">AWS Managed Services</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-primary">analytics</span>
-                                                <span class="small">Data Engineering &amp; Analytics</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-success">sync</span>
-                                                <span class="small">DevOps Automation</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-secondary">architecture</span>
-                                                <span class="small">Well-Architected Review</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-danger">cloud_lock</span>
-                                                <span class="small">Cloud Security</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-info">cloud_sync</span>
-                                                <span class="small">Serverless Computing</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-primary">auto_awesome</span>
-                                                <span class="small">AWS AI</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-success">storefront</span>
-                                                <span class="small">Small and Medium Business Services</span>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-warning">dns</span>
-                                                <span class="small">Amazon EC2</span>
-                                            </a>
-                                        </li>
-                                    </ul>
-                                </div>
-
-                                <!-- Microsoft -->
-                                <div class="col-6 col-md-4 col-lg-3">
-                                    <h6 class="fw-bold text-dark small mb-2">Microsoft</h6>
-                                    <ul class="list-unstyled mb-0">
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-primary">grid_view</span>
-                                                <span class="small">Microsoft 365 Services</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-info">hub</span>
-                                                <span class="small">Microsoft Dynamics 365 Services</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-success">bolt</span>
-                                                <span class="small">Power Platform Services</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-primary">cloud</span>
-                                                <span class="small">Azure Services</span>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-info">forum</span>
-                                                <span class="small">Copilot &amp; Copilot Studio Services</span>
-                                            </a>
-                                        </li>
-                                    </ul>
-                                </div>
-
-                                <!-- Cloud -->
-                                <div class="col-6 col-md-4 col-lg-3">
-                                    <h6 class="fw-bold text-dark small mb-2">Cloud</h6>
-                                    <ul class="list-unstyled mb-0">
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-primary">cloud_done</span>
-                                                <span class="small">Managed Cloud Services</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-secondary">label</span>
-                                                <span class="small">An item</span>
-                                            </a>
-                                        </li>
-                                        <li class="mb-1">
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-secondary">label</span>
-                                                <span class="small">A second item</span>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a class="dropdown-item rounded px-2 py-1 d-flex align-items-start gap-2 text-wrap" href="http://localhost:4200/#">
-                                                <span class="material-symbols-outlined jixo-item-icon text-secondary">label</span>
-                                                <span class="small">A third item</span>
-                                            </a>
-                                        </li>
-                                    </ul>
-                                </div>
-
-                            </div>
-                        </div>
-                    </div>
-                </li>
 
                 <!-- Services Menu -->
                 <!-- <li class="nav-item">
                     <a class="nav-link" routerLinkActive="active" routerLink="services">Services</a>
                 </li> -->
 
-                <!-- Services Mega Menu Style 1 -->
-                <li class="nav-item dropdown has-megamenu d-none-x">
-                    <a class="nav-link dropdown-toggle" [ngClass]="{ 'active' : isActive('service') }" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                        <span>Servicesc C</span>
-                    </a>
-                    <div class="dropdown-menu megamenu" aria-labelledby="navbarDropdown">
-                        <ng-container [ngTemplateOutlet]="megaMenuTemplate" [ngTemplateOutletContext]=" { megaMenuData: servicesMenu }"></ng-container>
-                    </div>
-                </li>
 
                 <!-- Services Mega Menu Style 2 -->
-                <li class="nav-item dropdown has-megamenu">
+                <li class="nav-item dropdown has-megamenu d-none">
                     <a class="nav-link dropdown-toggle" [ngClass]="{ 'active' : isActive('service') }" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                         <span>Services D</span>
                     </a>
@@ -331,7 +61,7 @@
                 </li>
 
                 <!-- Industries Mega Menu-->
-                <li class="nav-item dropdown has-megamenu">
+                <li class="nav-item dropdown has-megamenu d-none">
                     <a class="nav-link dropdown-toggle" [ngClass]="{ 'active' : isActive('industries') }" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                         <span>Industries</span>
                     </a>
@@ -341,7 +71,7 @@
                 </li>
 
                 <!-- Company Mega Menu-->
-                <li class="nav-item dropdown has-megamenu">
+                <li class="nav-item dropdown has-megamenu d-none">
                     <a class="nav-link dropdown-toggle" [ngClass]="{ 'active' : isActive('company') }" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                         <span>Company</span>
                     </a>
@@ -351,7 +81,7 @@
                 </li>
 
                 <!-- Contact Menu -->
-                <li class="nav-item">
+                <li class="nav-item d-none">
                     <a class="nav-link" routerLinkActive="active" routerLink="contact">Contact</a>
                 </li>
 
@@ -458,32 +188,6 @@
         </div>
     </div>
 </nav>
-
-<ng-template #megaMenuTemplate let-megaMenuData="megaMenuData">
-    <div class="container-fluid">
-        <p id="debug" class="p-3 bg-info">MegaMenuTemplate</p>
-        <p id="debug">{{megaMenuData | json}}</p>
-        <div class="row">
-            @for (c of megaMenuData ; track $index) {
-            <div class="col-3 p-3">
-                <div class="fw-bold">{{c.category}}</div>
-                @for (s of c.services ; track $index) {
-                <ng-container [ngTemplateOutlet]="navLinkStripe" [ngTemplateOutletContext]="{'navLinkStripe' : s}"></ng-container>
-                }
-            </div>
-            }
-        </div>
-        <div class="row m-3">
-            <div class="col-md-12">
-                <div class="list-group list-group-horizontal">
-                    <a href="#" class="list-group-item">An item</a>
-                    <a href="#" class="list-group-item">A second item</a>
-                    <a href="#" class="list-group-item">A third item</a>
-                </div>
-            </div>
-        </div>
-    </div>
-</ng-template>
 
 <ng-template #megaMenuTemplate1 let-megaMenuData="megaMenuData">
     <div class="container-fluid">
@@ -620,8 +324,4 @@
             </div>
         </a>
     </li>
-</ng-template>
-
-<ng-template #serviceDropdownTemplate>
-
 </ng-template>

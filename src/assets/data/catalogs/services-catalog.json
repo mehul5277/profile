@@ -1,6 +1,6 @@
 {
-  "label": "Services 1",
-  "symbol": "design_services",
+  "label": "Services",
+  "_symbol": "design_services",
   "columns": 3,
   "groups": [
     {

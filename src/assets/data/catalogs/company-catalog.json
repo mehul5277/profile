@@ -1,0 +1,111 @@
+{
+    "label": "Company",
+    "_symbol": "corporate_fare",
+    "columns": 3,
+    "groups": [
+        {
+            "title": "About JIXO",
+            "symbol": "info",
+            "symbolColor": "#2563eb",
+            "items": [
+                {
+                    "label": "About Us",
+                    "description": "Our mission, engineering ethos & story",
+                    "route": "/company/about",
+                    "symbol": "apartment",
+                    "symbolColor": "#2563eb",
+                    "symbolBg": "rgba(37, 99, 235, 0.1)"
+                },
+                {
+                    "label": "Leadership & Team",
+                    "description": "People driving delivery, AI & product excellence",
+                    "route": "/company/leadership",
+                    "symbol": "groups",
+                    "symbolColor": "#4f46e5",
+                    "symbolBg": "rgba(79, 70, 229, 0.1)"
+                },
+                {
+                    "label": "How We Work",
+                    "description": "Delivery model, governance & client partnership",
+                    "route": "/company/how-we-work",
+                    "symbol": "handshake",
+                    "symbolColor": "#0284c7",
+                    "symbolBg": "rgba(2, 132, 199, 0.1)"
+                }
+            ]
+        },
+        {
+            "title": "Insights & Culture",
+            "symbol": "article",
+            "symbolColor": "#0d9488",
+            "items": [
+                {
+                    "label": "Insights & Blog",
+                    "description": "Architecture notes, AI trends & practical guides",
+                    "route": "/company/insights",
+                    "symbol": "newspaper",
+                    "symbolColor": "#0d9488",
+                    "symbolBg": "rgba(13, 148, 136, 0.1)",
+                    "badge": "New"
+                },
+                {
+                    "label": "Case Studies",
+                    "description": "Real outcomes across cloud, data & digital builds",
+                    "route": "/company/case-studies",
+                    "symbol": "workspace_premium",
+                    "symbolColor": "#d97706",
+                    "symbolBg": "rgba(217, 119, 6, 0.1)"
+                },
+                {
+                    "label": "Careers",
+                    "description": "Open roles, builder culture & growth paths",
+                    "route": "/company/careers",
+                    "symbol": "work",
+                    "symbolColor": "#16a34a",
+                    "symbolBg": "rgba(22, 163, 74, 0.1)"
+                }
+            ]
+        },
+        {
+            "title": "Trust & Connect",
+            "symbol": "shield",
+            "symbolColor": "#7c3aed",
+            "items": [
+                {
+                    "label": "Trust, Security & Compliance",
+                    "description": "Data protection, reliability & operational standards",
+                    "route": "/company/trust-security",
+                    "symbol": "verified_user",
+                    "symbolColor": "#7c3aed",
+                    "symbolBg": "rgba(124, 58, 237, 0.1)"
+                },
+                {
+                    "label": "Partners & Ecosystem",
+                    "description": "Cloud, platform & technology alliances",
+                    "route": "/company/partners",
+                    "symbol": "hub",
+                    "symbolColor": "#9333ea",
+                    "symbolBg": "rgba(147, 51, 234, 0.1)"
+                },
+                {
+                    "label": "Contact Us",
+                    "description": "Start a conversation with our team",
+                    "route": "/contact",
+                    "symbol": "mail",
+                    "symbolColor": "#2563eb",
+                    "symbolBg": "rgba(37, 99, 235, 0.1)"
+                }
+            ]
+        }
+    ],
+    "callout": {
+        "badge": "Work With JIXO",
+        "symbol": "rocket_launch",
+        "symbolColor": "#2563eb",
+        "title": "Build with a dedicated engineering partner",
+        "description": "Whether you are modernizing platforms, scaling AI workflows, or hiring top talent, let's connect.",
+        "ctaLabel": "Get in Touch",
+        "ctaRoute": "/contact",
+        "ctaSymbol": "arrow_forward"
+    }
+}

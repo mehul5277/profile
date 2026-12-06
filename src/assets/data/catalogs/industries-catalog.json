@@ -1,0 +1,111 @@
+{
+    "label": "Industries",
+    "_symbol": "domain",
+    "columns": 3,
+    "groups": [
+        {
+            "title": "Financial & Regulated",
+            "symbol": "account_balance",
+            "symbolColor": "#2563eb",
+            "items": [
+                {
+                    "label": "Banking & Financial Services",
+                    "description": "Core modernization, fraud intelligence & digital channels",
+                    "route": "/industries/banking-financial-services",
+                    "symbol": "account_balance",
+                    "symbolColor": "#2563eb",
+                    "symbolBg": "rgba(37, 99, 235, 0.1)"
+                },
+                {
+                    "label": "Insurance",
+                    "description": "Claims automation, underwriting data & policy portals",
+                    "route": "/industries/insurance",
+                    "symbol": "verified_user",
+                    "symbolColor": "#0284c7",
+                    "symbolBg": "rgba(2, 132, 199, 0.1)"
+                },
+                {
+                    "label": "Public Sector & Government",
+                    "description": "Citizen services, compliance & secure cloud platforms",
+                    "route": "/industries/public-sector",
+                    "symbol": "assured_workload",
+                    "symbolColor": "#4f46e5",
+                    "symbolBg": "rgba(79, 70, 229, 0.1)"
+                }
+            ]
+        },
+        {
+            "title": "Commerce & Operations",
+            "symbol": "factory",
+            "symbolColor": "#0d9488",
+            "items": [
+                {
+                    "label": "Retail & E-Commerce",
+                    "description": "Omnichannel storefronts, inventory sync & personalization",
+                    "route": "/industries/retail-ecommerce",
+                    "symbol": "storefront",
+                    "symbolColor": "#0d9488",
+                    "symbolBg": "rgba(13, 148, 136, 0.1)"
+                },
+                {
+                    "label": "Manufacturing & Supply Chain",
+                    "description": "Connected operations, predictive maintenance & logistics",
+                    "route": "/industries/manufacturing-supply-chain",
+                    "symbol": "precision_manufacturing",
+                    "symbolColor": "#d97706",
+                    "symbolBg": "rgba(217, 119, 6, 0.1)"
+                },
+                {
+                    "label": "Healthcare & Life Sciences",
+                    "description": "Interoperable workflows, analytics & privacy governance",
+                    "route": "/industries/healthcare-life-sciences",
+                    "symbol": "health_and_safety",
+                    "symbolColor": "#16a34a",
+                    "symbolBg": "rgba(22, 163, 74, 0.1)"
+                }
+            ]
+        },
+        {
+            "title": "Technology & Media",
+            "symbol": "devices",
+            "symbolColor": "#7c3aed",
+            "items": [
+                {
+                    "label": "Software & Technology",
+                    "description": "Product engineering, AI agents & scalable cloud delivery",
+                    "route": "/industries/software-technology",
+                    "symbol": "memory",
+                    "symbolColor": "#7c3aed",
+                    "symbolBg": "rgba(124, 58, 237, 0.1)",
+                    "badge": "Popular"
+                },
+                {
+                    "label": "Media, Telecom & Communications",
+                    "description": "High-throughput platforms, real-time telemetry & engagement",
+                    "route": "/industries/media-telecom",
+                    "symbol": "cell_tower",
+                    "symbolColor": "#9333ea",
+                    "symbolBg": "rgba(147, 51, 234, 0.1)"
+                },
+                {
+                    "label": "Energy & Utilities",
+                    "description": "Grid observability, asset reliability & cloud automation",
+                    "route": "/industries/energy-utilities",
+                    "symbol": "bolt",
+                    "symbolColor": "#eab308",
+                    "symbolBg": "rgba(234, 179, 8, 0.14)"
+                }
+            ]
+        }
+    ],
+    "callout": {
+        "badge": "Industry Solutions",
+        "symbol": "apartment",
+        "symbolColor": "#2563eb",
+        "title": "Tailored workflows for your sector",
+        "description": "See how JIXO pairs AI, cloud, data, and digital engineering to solve domain-specific bottlenecks.",
+        "ctaLabel": "Explore All Industries",
+        "ctaRoute": "/industries",
+        "ctaSymbol": "arrow_forward"
+    }
+}
