@@ -1,0 +1,246 @@
+<!-- service-detail.component.html -->
+@if (vm$ | async; as vm) {
+<!-- HERO SECTION -->
+<section class="jixo-hero text-white position-relative overflow-hidden">
+    <div class="hero-grid-overlay"></div>
+    <div class="container position-relative py-5">
+        <!-- Dynamic Breadcrumb -->
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb mb-0 small">
+                <li class="breadcrumb-item">
+                    <a routerLink="/services" class="text-white-50 text-decoration-none hover-white">Services</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a [routerLink]="['/services', vm.category.slug]" class="text-white-50 text-decoration-none hover-white">
+                        {{ vm.category.title }}
+                    </a>
+                </li>
+                <li class="breadcrumb-item active text-info fw-medium" aria-current="page">
+                    {{ vm.service.title }}
+                </li>
+            </ol>
+        </nav>
+
+        <div class="row align-items-center g-5 py-lg-4">
+            <div [class]="vm.service.architectureLayers?.length ? 'col-lg-7' : 'col-lg-9'">
+                <span class="badge rounded-pill jixo-pill-badge px-3 py-2 mb-3 d-inline-flex align-items-center gap-2">
+                    <span class="material-symbols-outlined fs-6">{{ vm.service.icon }}</span>
+                    {{ vm.category.title }} · {{ vm.service.title }}
+                </span>
+
+                <h1 class="display-4 fw-bold lh-sm mb-3">{{ vm.service.heroTitle }}</h1>
+                <p class="lead text-white-50 mb-4 pe-lg-4">{{ vm.service.heroSubtitle }}</p>
+
+                <div class="d-flex flex-wrap gap-3">
+                    <a routerLink="/contact" [queryParams]="{ category: vm.category.slug, service: vm.service.slug }" class="btn btn-light btn-lg rounded-pill px-4 fw-semibold d-inline-flex align-items-center gap-2">
+                        Start Your Project
+                        <span class="material-symbols-outlined fs-5">arrow_forward</span>
+                    </a>
+                    <a href="#capabilities" class="btn btn-outline-light btn-lg rounded-pill px-4 fw-semibold d-inline-flex align-items-center gap-2">
+                        Explore Capabilities
+                        <span class="material-symbols-outlined fs-5">expand_more</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Optional Reference Architecture Card -->
+            @if (vm.service.architectureLayers?.length) {
+            <div class="col-lg-5">
+                <div class="jixo-glass-card p-4 rounded-4">
+                    <div class="d-flex align-items-center justify-content-between border-bottom border-secondary border-opacity-25 pb-3 mb-3">
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="material-symbols-outlined text-info">{{ vm.service.icon }}</span>
+                            <span class="fw-semibold">Reference Architecture</span>
+                        </div>
+                        <span class="badge bg-success bg-opacity-25 text-success border border-success border-opacity-25">
+                            Production Ready
+                        </span>
+                    </div>
+
+                    <div class="d-flex flex-column gap-2">
+                        @for (layer of vm.service.architectureLayers; track layer.tag; let last = $last) {
+                        <div class="arch-layer p-3 rounded-3" [class.border-info]="layer.featured" [class.border-opacity-50]="layer.featured">
+                            <div class="small text-info fw-semibold text-uppercase">{{ layer.tag }}</div>
+                            <div class="fw-medium small mt-1">{{ layer.items }}</div>
+                        </div>
+                        @if (!last) {
+                        <div class="text-center text-white-50 lh-1">
+                            <span class="material-symbols-outlined fs-5">swap_vert</span>
+                        </div>
+                        }
+                        }
+                    </div>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- METRICS STRIP -->
+<section class="border-bottom bg-light py-4">
+    <div class="container">
+        <div class="row g-4 text-center text-md-start">
+            @for (metric of vm.catalog.landing.metrics; track metric.label) {
+            <div class="col-6 col-md-3">
+                <div class="h2 fw-bold text-primary mb-1">{{ metric.value }}</div>
+                <div class="small text-muted fw-medium">{{ metric.label }}</div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- CAPABILITIES GRID -->
+@if (vm.service.capabilities.length) {
+<section id="capabilities" class="py-5 my-lg-4">
+    <div class="container">
+        <div class="row mb-5">
+            <div class="col-lg-8">
+                <div class="text-uppercase text-primary fw-bold small tracking-wide mb-2">Core Capabilities</div>
+                <h2 class="display-6 fw-bold mb-3">What We Deliver in {{ vm.service.title }}</h2>
+                <p class="text-muted lead mb-0">{{ vm.service.shortDescription }}</p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            @for (cap of vm.service.capabilities; track cap.title) {
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 shadow-sm rounded-4 jixo-capability-card p-2">
+                    <div class="card-body d-flex flex-column">
+                        <div class="icon-box rounded-3 d-inline-flex align-items-center justify-content-center mb-4">
+                            <span class="material-symbols-outlined fs-3 text-primary">{{ cap.icon }}</span>
+                        </div>
+                        <h3 class="h5 fw-bold mb-2">{{ cap.title }}</h3>
+                        <p class="text-muted small mb-4 flex-grow-1">{{ cap.description }}</p>
+                        <ul class="list-unstyled mb-0 pt-3 border-top small">
+                            @for (item of cap.highlights; track item) {
+                            <li class="d-flex align-items-center gap-2 mb-2 text-dark">
+                                <span class="material-symbols-outlined text-primary fs-6">check_circle</span>
+                                <span>{{ item }}</span>
+                            </li>
+                            }
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
+}
+
+<!-- DELIVERY METHODOLOGY -->
+@if (vm.service.deliveryPhases.length) {
+<section class="py-5 bg-light border-top border-bottom">
+    <div class="container py-lg-3">
+        <div class="text-center max-w-700 mx-auto mb-5">
+            <div class="text-uppercase text-primary fw-bold small tracking-wide mb-2">How We Deliver</div>
+            <h2 class="display-6 fw-bold mb-3">Structured Engineering Lifecycle</h2>
+        </div>
+
+        <div class="row g-4">
+            @for (phase of vm.service.deliveryPhases; track phase.step) {
+            <div class="col-md-6 col-lg-3">
+                <div class="bg-white p-4 rounded-4 shadow-sm h-100">
+                    <span class="display-6 fw-bold text-primary text-opacity-25 d-block mb-3">{{ phase.step }}</span>
+                    <h3 class="h5 fw-bold mb-2">{{ phase.title }}</h3>
+                    <p class="text-muted small mb-0">{{ phase.description }}</p>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
+}
+
+<!-- TECHNOLOGY STACK -->
+@if (vm.service.techStack.length) {
+<section class="py-5 my-lg-4">
+    <div class="container">
+        <div class="mb-5">
+            <div class="text-uppercase text-primary fw-bold small tracking-wide mb-2">Technology Ecosystem</div>
+            <h2 class="display-6 fw-bold mb-0">Platforms, Frameworks & Tooling</h2>
+        </div>
+
+        <div class="row g-4">
+            @for (group of vm.service.techStack; track group.category) {
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded-4 p-4 h-100">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="material-symbols-outlined text-primary">{{ group.icon }}</span>
+                        <h3 class="h6 fw-bold mb-0">{{ group.category }}</h3>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2">
+                        @for (tech of group.items; track tech) {
+                        <span class="badge bg-light text-dark border fw-medium px-3 py-2 rounded-pill">
+                            {{ tech }}
+                        </span>
+                        }
+                    </div>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
+}
+
+<!-- RELATED SERVICES IN SAME CATEGORY -->
+@if (vm.relatedServices.length) {
+<section class="py-5 bg-light border-top">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <div>
+                <div class="text-uppercase text-primary fw-bold small tracking-wide mb-1">More in {{ vm.category.title }}</div>
+                <h2 class="h4 fw-bold mb-0">Explore Related Services</h2>
+            </div>
+            <a [routerLink]="['/services', vm.category.slug]" class="small fw-semibold text-decoration-none">
+                View All {{ vm.category.title }} →
+            </a>
+        </div>
+
+        <div class="row g-4">
+            @for (rel of vm.relatedServices; track rel.slug) {
+            <div class="col-md-6 col-lg-4">
+                <div class="bg-white p-4 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex align-items-center gap-2 mb-2">
+                            <span class="material-symbols-outlined text-primary">{{ rel.icon }}</span>
+                            <h3 class="h6 fw-bold mb-0">{{ rel.title }}</h3>
+                        </div>
+                        <p class="text-muted small mb-3">{{ rel.shortDescription }}</p>
+                    </div>
+                    <a [routerLink]="['/services', vm.category.slug, rel.slug]" class="small fw-semibold text-primary text-decoration-none d-inline-flex align-items-center gap-1">
+                        Learn More
+                        <span class="material-symbols-outlined fs-6">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
+}
+
+<!-- CTA BANNER -->
+<section class="py-5">
+    <div class="container">
+        <div class="jixo-cta-banner rounded-4 p-4 p-lg-5 text-white text-center text-lg-start">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <div class="text-uppercase text-info fw-bold small mb-2">{{ vm.service.cta.eyebrow }}</div>
+                    <h2 class="display-6 fw-bold mb-2">{{ vm.service.cta.title }}</h2>
+                    <p class="text-white-50 mb-0">{{ vm.service.cta.subtitle }}</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a routerLink="/contact" [queryParams]="{ category: vm.category.slug, service: vm.service.slug }" class="btn btn-light btn-lg rounded-pill px-4 fw-semibold d-inline-flex align-items-center gap-2">
+                        Talk to an Expert
+                        <span class="material-symbols-outlined fs-5">headset_mic</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+}

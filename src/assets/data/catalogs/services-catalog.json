@@ -12,7 +12,7 @@
         {
           "label": "API & Application Development",
           "description": "Scalable APIs, microservices & custom web apps",
-          "route": "/services/digital-engineering/api-app-dev",
+          "route": "/services/digital-engineering/api-application-development",
           "symbol": "api",
           "symbolColor": "#2563eb",
           "symbolBg": "rgba(37, 99, 235, 0.1)"
@@ -36,7 +36,7 @@
         {
           "label": "Quality Engineering & Automation",
           "description": "Automated testing, CI/CD gates & release reliability",
-          "route": "/services/digital-engineering/quality-engineering",
+          "route": "/services/digital-engineering/quality-engineering-automation",
           "symbol": "fact_check",
           "symbolColor": "#059669",
           "symbolBg": "rgba(5, 150, 105, 0.1)"
@@ -44,7 +44,7 @@
         {
           "label": "UI/UX Engineering & Modernization",
           "description": "Design systems, accessible interfaces & legacy upgrades",
-          "route": "/services/digital-engineering/ui-ux",
+          "route": "/services/digital-engineering/ui-ux-engineering-modernization",
           "symbol": "design_services",
           "symbolColor": "#7c3aed",
           "symbolBg": "rgba(124, 58, 237, 0.1)"
@@ -59,7 +59,7 @@
         {
           "label": "Responsible AI Consulting",
           "description": "Safe adoption guardrails & human-in-the-loop design",
-          "route": "/services/ai-automation/responsible-ai",
+          "route": "/services/ai-automation/genai-autonomous-agents",
           "symbol": "verified_user",
           "symbolColor": "#0d9488",
           "symbolBg": "rgba(13, 148, 136, 0.1)"

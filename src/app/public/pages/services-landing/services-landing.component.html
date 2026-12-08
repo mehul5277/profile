@@ -1,0 +1,170 @@
+<!-- services-landing.component.html -->
+ 
+@if (catalog(); as data) {
+<!-- HERO SECTION -->
+<section class="jixo-hero text-white position-relative overflow-hidden">
+    <div class="hero-grid-overlay"></div>
+    <div class="container position-relative py-5">
+        <!-- Breadcrumb -->
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb mb-0 small">
+                <li class="breadcrumb-item">
+                    <a routerLink="/" class="text-white-50 text-decoration-none hover-white">Home</a>
+                </li>
+                @if (activeCategory(); as cat) {
+                <li class="breadcrumb-item">
+                    <a routerLink="/services" class="text-white-50 text-decoration-none hover-white">Services</a>
+                </li>
+                <li class="breadcrumb-item active text-info fw-medium" aria-current="page">
+                    {{ cat.title }}
+                </li>
+                } @else {
+                <li class="breadcrumb-item active text-info fw-medium" aria-current="page">Services</li>
+                }
+            </ol>
+        </nav>
+
+        <div class="row align-items-center g-5 py-lg-4">
+            <div class="col-lg-8">
+                <span class="badge rounded-pill jixo-pill-badge px-3 py-2 mb-3 d-inline-flex align-items-center gap-2">
+                    <span class="material-symbols-outlined fs-6">
+                        {{ activeCategory()?.icon || 'hub' }}
+                    </span>
+                    {{ activeCategory() ? 'Services · ' + activeCategory()!.title : data.landing.badge }}
+                </span>
+
+                <h1 class="display-4 fw-bold lh-sm mb-3">
+                    {{ activeCategory()?.heroTitle || data.landing.title }}
+                </h1>
+
+                <p class="lead text-white-50 mb-4 pe-lg-5">
+                    {{ activeCategory()?.heroSubtitle || data.landing.subtitle }}
+                </p>
+
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="#services-catalog" class="btn btn-light btn-lg rounded-pill px-4 fw-semibold d-inline-flex align-items-center gap-2">
+                        Explore Services
+                        <span class="material-symbols-outlined fs-5">arrow_forward</span>
+                    </a>
+                    <a routerLink="/contact" class="btn btn-outline-light btn-lg rounded-pill px-4 fw-semibold d-inline-flex align-items-center gap-2">
+                        Talk to an Expert
+                        <span class="material-symbols-outlined fs-5">headset_mic</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- METRICS STRIP -->
+<section class="border-bottom bg-light py-4">
+    <div class="container">
+        <div class="row g-4 text-center text-md-start">
+            @for (metric of data.landing.metrics; track metric.label) {
+            <div class="col-6 col-md-3">
+                <div class="h2 fw-bold text-primary mb-1">{{ metric.value }}</div>
+                <div class="small text-muted fw-medium">{{ metric.label }}</div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORY FILTER PILLS (Shown on main /services landing page) -->
+@if (!activeCategory()) {
+<section class="py-4 border-bottom bg-white sticky-top z-2">
+    <div class="container">
+        <div class="d-flex flex-wrap gap-2 align-items-center">
+            <button type="button" class="btn btn-sm rounded-pill px-3 py-2 fw-medium" [class.btn-primary]="selectedTabSlug() === 'all'" [class.btn-outline-secondary]="selectedTabSlug() !== 'all'" (click)="selectedTabSlug.set('all')">
+                All Practice Areas
+            </button>
+
+            @for (cat of data.categories; track cat.slug) {
+            <button type="button" class="btn btn-sm rounded-pill px-3 py-2 fw-medium d-inline-flex align-items-center gap-1" [class.btn-primary]="selectedTabSlug() === cat.slug" [class.btn-outline-secondary]="selectedTabSlug() !== cat.slug" (click)="selectedTabSlug.set(cat.slug)">
+                <span class="material-symbols-outlined fs-6">{{ cat.icon }}</span>
+                {{ cat.title }}
+            </button>
+            }
+        </div>
+    </div>
+</section>
+}
+
+<!-- SERVICES CATALOG SECTIONS -->
+<section id="services-catalog" class="py-5">
+    <div class="container">
+        @for (category of visibleCategories(); track category.slug; let last = $last) {
+        <div [class.mb-5]="!last" [class.pb-5]="!last" [class.border-bottom]="!last">
+            <!-- Category Header -->
+            <div class="row align-items-end mb-4 g-3">
+                <div class="col-lg-8">
+                    <div class="d-inline-flex align-items-center gap-2 text-uppercase text-primary fw-bold small tracking-wide mb-2">
+                        <span class="material-symbols-outlined fs-5">{{ category.icon }}</span>
+                        {{ category.title }}
+                    </div>
+                    <h2 class="h3 fw-bold mb-2">{{ category.heroTitle }}</h2>
+                    <p class="text-muted mb-0">{{ category.shortDescription }}</p>
+                </div>
+
+                @if (!activeCategory()) {
+                <div class="col-lg-4 text-lg-end">
+                    <a [routerLink]="['/services', category.slug]" class="btn btn-outline-primary rounded-pill px-4 fw-semibold d-inline-flex align-items-center gap-1">
+                        View {{ category.title }} Overview
+                        <span class="material-symbols-outlined fs-5">arrow_forward</span>
+                    </a>
+                </div>
+                }
+            </div>
+
+            <!-- Service Cards Grid -->
+            <div class="row g-4">
+                @for (svc of category.services; track svc.slug) {
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 jixo-capability-card p-3">
+                        <div class="card-body d-flex flex-column">
+                            <div class="icon-box rounded-3 d-inline-flex align-items-center justify-content-center mb-4">
+                                <span class="material-symbols-outlined fs-3 text-primary">{{ svc.icon }}</span>
+                            </div>
+
+                            <h3 class="h5 fw-bold mb-2">{{ svc.title }}</h3>
+                            <p class="text-muted small mb-4 flex-grow-1">{{ svc.shortDescription }}</p>
+
+                            <div class="pt-3 border-top">
+                                <a [routerLink]="['/services', category.slug, svc.slug]" class="fw-semibold text-primary text-decoration-none d-inline-flex align-items-center gap-1">
+                                    Explore {{ svc.title }}
+                                    <span class="material-symbols-outlined fs-5">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                }
+            </div>
+        </div>
+        }
+    </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="py-5">
+    <div class="container">
+        <div class="jixo-cta-banner rounded-4 p-4 p-lg-5 text-white text-center text-lg-start">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <div class="text-uppercase text-info fw-bold small mb-2">Let’s Work Together</div>
+                    <h2 class="display-6 fw-bold mb-2">Need a Tailored Engineering & Cloud Roadmap?</h2>
+                    <p class="text-white-50 mb-0">
+                        Combine AI automation, cloud architecture, and digital engineering with a dedicated JIXO solutions team.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a routerLink="/contact" class="btn btn-light btn-lg rounded-pill px-4 fw-semibold d-inline-flex align-items-center gap-2">
+                        Get in Touch
+                        <span class="material-symbols-outlined fs-5">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+}

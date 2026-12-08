@@ -1,0 +1,1080 @@
+{
+    "landing": {
+        "badge": "Services · End-to-End Engineering",
+        "title": "Technology Services Built for Scale & Measurable Growth",
+        "subtitle": "From Digital Engineering and Autonomous AI to Cloud and Enterprise Data, we partner with forward-thinking organizations to architect, build, and scale mission-critical platforms.",
+        "metrics": [
+            {
+                "value": "99.99%",
+                "label": "Target Platform & API Uptime"
+            },
+            {
+                "value": "3x",
+                "label": "Faster Release Cycles via CI/CD"
+            },
+            {
+                "value": "< 50ms",
+                "label": "Sub-50ms Edge Gateway Latency"
+            },
+            {
+                "value": "100%",
+                "label": "Zero-Trust Security Alignment"
+            }
+        ]
+    },
+    "categories": [
+        {
+            "slug": "digital-engineering",
+            "icon": "code",
+            "title": "Digital Engineering",
+            "shortDescription": "Build scalable, user-centric web and enterprise platforms engineered for high performance and seamless integration.",
+            "heroTitle": "Digital Engineering Built for Scale and Impact",
+            "heroSubtitle": "Design, build, and modernize scalable digital systems, APIs, and applications using modern engineering practices.",
+            "services": [
+                {
+                    "slug": "api-application-development",
+                    "icon": "api",
+                    "title": "API & Application Development",
+                    "shortDescription": "Scalable APIs, microservices & custom web apps engineered for high throughput and maintainability.",
+                    "heroTitle": "API & Application Development Built for Scale",
+                    "heroSubtitle": "We architect resilient custom applications, high-throughput API ecosystems, and seamless enterprise integrations that connect your data and accelerate growth.",
+                    "architectureLayers": [
+                        {
+                            "tag": "Experience Layer",
+                            "items": "Web Portals · Mobile Apps · Partner Dashboards"
+                        },
+                        {
+                            "tag": "API & Integration Gateway",
+                            "items": "REST · GraphQL · gRPC · Event Streams · OAuth 2.1",
+                            "featured": true
+                        },
+                        {
+                            "tag": "Core & Cloud Systems",
+                            "items": "Microservices · ERP / CRM · Real-Time Data Pipelines"
+                        }
+                    ],
+                    "capabilities": [
+                        {
+                            "icon": "web",
+                            "title": "Custom Enterprise Web Applications",
+                            "description": "High-performance, accessible web platforms built with modern reactive frameworks.",
+                            "highlights": [
+                                "Micro-Frontend Architecture",
+                                "WCAG AA Accessibility",
+                                "Real-Time State & Dashboards"
+                            ]
+                        },
+                        {
+                            "icon": "api",
+                            "title": "REST, GraphQL & gRPC API Engineering",
+                            "description": "Contract-first, versioned APIs designed for predictable latency and effortless adoption.",
+                            "highlights": [
+                                "OpenAPI / Swagger Specs",
+                                "Rate Limiting & Caching",
+                                "Webhook & Event Streams"
+                            ]
+                        },
+                        {
+                            "icon": "hub",
+                            "title": "System Integration & Middleware",
+                            "description": "Connect legacy ERPs, CRMs, payment gateways, and cloud services into unified workflows.",
+                            "highlights": [
+                                "Event-Driven Messaging (Kafka)",
+                                "Legacy Modernization",
+                                "B2B Partner Connectors"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Discovery & Contract Design",
+                            "description": "Define domain boundaries, schemas, and OpenAPI contracts upfront."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Agile Full-Stack Engineering",
+                            "description": "Iterative two-week sprints with automated unit and contract testing."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Security & Load Hardening",
+                            "description": "Stress-test peak traffic spikes and validate OWASP API Top 10 compliance."
+                        },
+                        {
+                            "step": "04",
+                            "title": "CI/CD & Observability",
+                            "description": "Blue-green deployments backed by distributed tracing and SLA monitoring."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Frontend",
+                            "icon": "code_xml",
+                            "items": [
+                                "Angular",
+                                "React",
+                                "Next.js",
+                                "TypeScript",
+                                "Bootstrap 5"
+                            ]
+                        },
+                        {
+                            "category": "Backend & APIs",
+                            "icon": "dns",
+                            "items": [
+                                ".NET 9",
+                                "Node.js",
+                                "Python (FastAPI)",
+                                "Spring Boot",
+                                "GraphQL"
+                            ]
+                        },
+                        {
+                            "category": "Data & Events",
+                            "icon": "database",
+                            "items": [
+                                "PostgreSQL",
+                                "SQL Server",
+                                "MongoDB",
+                                "Redis",
+                                "Apache Kafka"
+                            ]
+                        },
+                        {
+                            "category": "Cloud & DevOps",
+                            "icon": "cloud",
+                            "items": [
+                                "Azure",
+                                "AWS",
+                                "Docker",
+                                "Kubernetes",
+                                "Terraform"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Ready to Build?",
+                        "title": "Let’s Architect Your Next Application or API Platform",
+                        "subtitle": "Schedule a technical architecture session with our digital engineering leads."
+                    }
+                },
+                {
+                    "slug": "cyber-security",
+                    "icon": "security",
+                    "title": "Cyber Security",
+                    "shortDescription": "Threat defense, zero-trust architecture & enterprise security posture hardening.",
+                    "heroTitle": "Zero-Trust Cyber Security & Threat Defense",
+                    "heroSubtitle": "Protect applications, cloud workloads, and sensitive data with proactive threat detection, identity governance, and continuous compliance.",
+                    "architectureLayers": [
+                        {
+                            "tag": "Identity & Access Perimeter",
+                            "items": "Zero-Trust IAM · MFA · Conditional Access · OIDC"
+                        },
+                        {
+                            "tag": "Application & API Defense",
+                            "items": "WAF · SAST / DAST · Secrets Vault · mTLS",
+                            "featured": true
+                        },
+                        {
+                            "tag": "Infrastructure & SIEM",
+                            "items": "Cloud Security Posture · 24/7 Threat Telemetry · Compliance"
+                        }
+                    ],
+                    "capabilities": [
+                        {
+                            "icon": "shield_lock",
+                            "title": "Zero-Trust Architecture & IAM",
+                            "description": "Enforce least-privilege access across every user, service account, and API endpoint.",
+                            "highlights": [
+                                "Identity Federation & SSO",
+                                "Role & Policy Governance",
+                                "Privileged Access Management"
+                            ]
+                        },
+                        {
+                            "icon": "bug_report",
+                            "title": "AppSec & DevSecOps Pipelines",
+                            "description": "Embed automated vulnerability scanning and secrets detection directly into CI/CD.",
+                            "highlights": [
+                                "Automated SAST / DAST",
+                                "Container Image Signing",
+                                "Dependency Audits"
+                            ]
+                        },
+                        {
+                            "icon": "policy",
+                            "title": "Compliance & Risk Posture",
+                            "description": "Align engineering controls with SOC 2, ISO 27001, HIPAA, and GDPR requirements.",
+                            "highlights": [
+                                "Continuous Posture Audits",
+                                "Encryption Key Management",
+                                "Incident Response Playbooks"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Threat Modeling & Audit",
+                            "description": "Identify attack surfaces, identity gaps, and compliance baselines."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Zero-Trust Blueprint",
+                            "description": "Design network segmentation, IAM policies, and encryption standards."
+                        },
+                        {
+                            "step": "03",
+                            "title": "DevSecOps Automation",
+                            "description": "Integrate automated security gates and posture monitoring."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Continuous Defense",
+                            "description": "Real-time SIEM alerting, penetration testing, and rapid remediation."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Identity & Access",
+                            "icon": "key",
+                            "items": [
+                                "Microsoft Entra ID",
+                                "Okta",
+                                "Auth0",
+                                "HashiCorp Vault"
+                            ]
+                        },
+                        {
+                            "category": "Cloud Security",
+                            "icon": "cloud_done",
+                            "items": [
+                                "Microsoft Defender",
+                                "AWS Security Hub",
+                                "CrowdStrike",
+                                "Cloudflare"
+                            ]
+                        },
+                        {
+                            "category": "AppSec Tooling",
+                            "icon": "security",
+                            "items": [
+                                "SonarQube",
+                                "Snyk",
+                                "OWASP ZAP",
+                                "Trivy"
+                            ]
+                        },
+                        {
+                            "category": "Compliance",
+                            "icon": "verified",
+                            "items": [
+                                "SOC 2",
+                                "ISO 27001",
+                                "HIPAA",
+                                "NIST CSF"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Secure Your Enterprise",
+                        "title": "Assess and Harden Your Security Posture",
+                        "subtitle": "Book a security architecture review with our certified cyber security specialists."
+                    }
+                },
+                {
+                    "slug": "product-engineering",
+                    "icon": "engineering",
+                    "title": "Product Engineering Services",
+                    "shortDescription": "End-to-end digital product build, MVP launch & continuous feature iteration.",
+                    "heroTitle": "End-to-End Digital Product Engineering",
+                    "heroSubtitle": "Take new digital products from concept and rapid MVP validation to multi-tenant SaaS scale with dedicated cross-functional squads.",
+                    "capabilities": [
+                        {
+                            "icon": "rocket_launch",
+                            "title": "Rapid MVP & Prototype Validation",
+                            "description": "Validate market fit quickly with production-grade architectures built to evolve.",
+                            "highlights": [
+                                "4–8 Week MVP Delivery",
+                                "Telemetry & User Analytics",
+                                "Modular Foundations"
+                            ]
+                        },
+                        {
+                            "icon": "deployed_code",
+                            "title": "Multi-Tenant SaaS Platforms",
+                            "description": "Engineer tenant isolation, subscription billing, and self-service onboarding at scale.",
+                            "highlights": [
+                                "Tenant Data Isolation",
+                                "Usage Metering & Billing",
+                                "Role-Based Admin Portals"
+                            ]
+                        },
+                        {
+                            "icon": "speed",
+                            "title": "Continuous Product Evolution",
+                            "description": "Accelerate roadmap velocity with feature flags, A/B experimentation, and automated releases.",
+                            "highlights": [
+                                "Feature Flag Rollouts",
+                                "Performance Optimization",
+                                "Dedicated Product Pods"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Product Discovery",
+                            "description": "Align user journeys, success KPIs, and technical architecture."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Iterative MVP Build",
+                            "description": "Deliver working increments every sprint with stakeholder demos."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Production Launch",
+                            "description": "Auto-scaling cloud rollout, observability, and onboarding readiness."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Scale & Iterate",
+                            "description": "Data-driven feature expansion and continuous UX refinement."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Frontend",
+                            "icon": "web",
+                            "items": [
+                                "Angular",
+                                "React",
+                                "TypeScript",
+                                "Bootstrap 5"
+                            ]
+                        },
+                        {
+                            "category": "Backend",
+                            "icon": "dns",
+                            "items": [
+                                ".NET",
+                                "Node.js",
+                                "Python",
+                                "PostgreSQL"
+                            ]
+                        },
+                        {
+                            "category": "Product Ops",
+                            "icon": "analytics",
+                            "items": [
+                                "LaunchDarkly",
+                                "Stripe",
+                                "PostHog",
+                                "Sentry"
+                            ]
+                        },
+                        {
+                            "category": "Cloud",
+                            "icon": "cloud",
+                            "items": [
+                                "Azure",
+                                "AWS",
+                                "Docker",
+                                "GitHub Actions"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Launch Faster",
+                        "title": "Turn Your Product Vision into Market-Ready Software",
+                        "subtitle": "Partner with a dedicated JIXO product engineering pod."
+                    }
+                },
+                {
+                    "slug": "quality-engineering-automation",
+                    "icon": "fact_check",
+                    "title": "Quality Engineering & Automation",
+                    "shortDescription": "Automated testing, CI/CD quality gates & high-confidence release reliability.",
+                    "heroTitle": "Continuous Quality Engineering & Test Automation",
+                    "heroSubtitle": "Shift quality left with automated end-to-end test suites, API contract verification, and performance engineering baked into every deployment.",
+                    "capabilities": [
+                        {
+                            "icon": "terminal",
+                            "title": "UI & API Test Automation",
+                            "description": "Eliminate manual regression bottlenecks with fast, deterministic automated test suites.",
+                            "highlights": [
+                                "Playwright & Cypress E2E",
+                                "Automated API Contract Tests",
+                                "Cross-Browser Execution"
+                            ]
+                        },
+                        {
+                            "icon": "speed",
+                            "title": "Performance & Load Engineering",
+                            "description": "Benchmark throughput, latency, and auto-scaling thresholds before peak traffic events.",
+                            "highlights": [
+                                "k6 & JMeter Load Suites",
+                                "Bottleneck Profiling",
+                                "SLA Verification"
+                            ]
+                        },
+                        {
+                            "icon": "checklist",
+                            "title": "CI/CD Quality Gates",
+                            "description": "Enforce code coverage, accessibility, and security checks automatically on every PR.",
+                            "highlights": [
+                                "Parallel Test Runners",
+                                "WCAG Accessibility Audits",
+                                "Zero-Regression Releases"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Quality Assessment",
+                            "description": "Audit test coverage gaps, flakiness, and release cycle bottlenecks."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Automation Framework",
+                            "description": "Architect maintainable Page-Object and API test harnesses."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Pipeline Integration",
+                            "description": "Wire parallel execution and reporting into CI/CD workflows."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Continuous Benchmarking",
+                            "description": "Ongoing performance regression and synthetic monitoring."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "E2E & UI",
+                            "icon": "web",
+                            "items": [
+                                "Playwright",
+                                "Cypress",
+                                "Selenium",
+                                "Axe-Core"
+                            ]
+                        },
+                        {
+                            "category": "API & Contract",
+                            "icon": "api",
+                            "items": [
+                                "Postman / Newman",
+                                "Pact",
+                                "REST Assured",
+                                "Supertest"
+                            ]
+                        },
+                        {
+                            "category": "Performance",
+                            "icon": "speed",
+                            "items": [
+                                "Grafana k6",
+                                "Apache JMeter",
+                                "Locust"
+                            ]
+                        },
+                        {
+                            "category": "CI/CD",
+                            "icon": "sync",
+                            "items": [
+                                "GitHub Actions",
+                                "Azure Pipelines",
+                                "Jenkins",
+                                "Allure Reports"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Ship With Confidence",
+                        "title": "Accelerate Releases Without Sacrificing Stability",
+                        "subtitle": "Let our quality architects design an automated testing strategy for your stack."
+                    }
+                },
+                {
+                    "slug": "ui-ux-engineering-modernization",
+                    "icon": "design_services",
+                    "title": "UI/UX Engineering & Modernization",
+                    "shortDescription": "Design systems, accessible interfaces & legacy frontend modernization.",
+                    "heroTitle": "UI/UX Engineering & Frontend Modernization",
+                    "heroSubtitle": "Transform complex enterprise workflows into intuitive, accessible, and high-performing user interfaces backed by scalable design systems.",
+                    "capabilities": [
+                        {
+                            "icon": "palette",
+                            "title": "Enterprise Design Systems",
+                            "description": "Build reusable component libraries and design tokens for consistent branding across apps.",
+                            "highlights": [
+                                "Figma-to-Code Tokens",
+                                "Angular / React UI Kits",
+                                "Interactive Documentation"
+                            ]
+                        },
+                        {
+                            "icon": "accessibility_new",
+                            "title": "WCAG & Inclusive Accessibility",
+                            "description": "Ensure full keyboard navigation, screen-reader support, and contrast compliance.",
+                            "highlights": [
+                                "WCAG 2.1 AA Compliance",
+                                "Semantic HTML & ARIA",
+                                "Assistive Tech Testing"
+                            ]
+                        },
+                        {
+                            "icon": "upgrade",
+                            "title": "Legacy UI Modernization",
+                            "description": "Upgrade aging desktop or server-rendered screens into responsive single-page applications.",
+                            "highlights": [
+                                "Responsive Mobile-First UX",
+                                "Core Web Vitals Tuning",
+                                "Incremental UI Migration"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "UX Audit & Research",
+                            "description": "Evaluate usability friction, accessibility compliance, and user flows."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Interactive Prototyping",
+                            "description": "Validate wireframes and high-fidelity Figma prototypes with real users."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Component Engineering",
+                            "description": "Develop modular, accessible UI components and theme tokens."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Rollout & UX Telemetry",
+                            "description": "Measure adoption, task completion speed, and Core Web Vitals."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Frameworks",
+                            "icon": "code_xml",
+                            "items": [
+                                "Angular",
+                                "React",
+                                "TypeScript",
+                                "RxJS / Signals"
+                            ]
+                        },
+                        {
+                            "category": "Styling & UI",
+                            "icon": "palette",
+                            "items": [
+                                "Bootstrap 5",
+                                "SCSS",
+                                "Tailwind CSS",
+                                "Material Symbols"
+                            ]
+                        },
+                        {
+                            "category": "Design & Docs",
+                            "icon": "design_services",
+                            "items": [
+                                "Figma",
+                                "Storybook",
+                                "Design Tokens"
+                            ]
+                        },
+                        {
+                            "category": "Performance",
+                            "icon": "speed",
+                            "items": [
+                                "Lighthouse",
+                                "Core Web Vitals",
+                                "WCAG 2.1 AA"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Elevate User Experience",
+                        "title": "Modernize Your Interfaces & Design System",
+                        "subtitle": "Connect with our UI/UX engineers to streamline your digital product experience."
+                    }
+                }
+            ]
+        },
+        {
+            "slug": "ai-automation",
+            "icon": "neurology",
+            "title": "AI & Automation",
+            "shortDescription": "Eliminate operational bottlenecks with autonomous AI agents, RAG pipelines, and predictive ML models.",
+            "heroTitle": "Autonomous AI & Intelligent Automation at Scale",
+            "heroSubtitle": "Move beyond manual workflows with production-grade GenAI agents, governed RAG knowledge systems, and predictive machine learning.",
+            "services": [
+                {
+                    "slug": "genai-autonomous-agents",
+                    "icon": "smart_toy",
+                    "title": "GenAI and Autonomous Agents Services",
+                    "shortDescription": "Task-driven agents, RAG pipelines & multi-step workflow automation.",
+                    "heroTitle": "GenAI & Autonomous Agent Engineering",
+                    "heroSubtitle": "Design and deploy intelligent agents that reason, plan, and execute complex multi-step workflows securely across your enterprise data.",
+                    "architectureLayers": [
+                        {
+                            "tag": "Agent Orchestration",
+                            "items": "Multi-Agent Planners · Tool Calling · Human-in-the-Loop"
+                        },
+                        {
+                            "tag": "Enterprise RAG & Memory",
+                            "items": "Vector Search · Hybrid Retrieval · Citation Guardrails",
+                            "featured": true
+                        },
+                        {
+                            "tag": "Foundation Models & APIs",
+                            "items": "Azure OpenAI · AWS Bedrock · Vertex AI · Enterprise ERP/CRM"
+                        }
+                    ],
+                    "capabilities": [
+                        {
+                            "icon": "smart_toy",
+                            "title": "Autonomous Workflow Agents",
+                            "description": "Agents equipped with governed API tools to automate triage, research, and operations.",
+                            "highlights": [
+                                "Multi-Step Reasoning",
+                                "Human-in-the-Loop Approvals",
+                                "Audit Logging"
+                            ]
+                        },
+                        {
+                            "icon": "manage_search",
+                            "title": "Enterprise RAG Knowledge Pipelines",
+                            "description": "Ground LLM responses in proprietary documents with source citations and RBAC filtering.",
+                            "highlights": [
+                                "Hybrid Semantic Search",
+                                "Document Ingestion Pipelines",
+                                "Hallucination Guardrails"
+                            ]
+                        },
+                        {
+                            "icon": "forum",
+                            "title": "Custom Enterprise Copilots",
+                            "description": "Embed conversational assistants directly inside internal portals and customer apps.",
+                            "highlights": [
+                                "Context-Aware Actions",
+                                "Streaming UI Experiences",
+                                "Latency & Token Optimization"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Use-Case & ROI Scoping",
+                            "description": "Identify high-leverage workflows and define accuracy benchmarks."
+                        },
+                        {
+                            "step": "02",
+                            "title": "RAG & Agent Prototyping",
+                            "description": "Connect knowledge sources, tool APIs, and safety guardrails."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Evals & Red-Teaming",
+                            "description": "Validate groundedness, latency, and prompt-injection resilience."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Production LLMOps",
+                            "description": "Deploy with token telemetry, cost controls, and continuous feedback."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Models & Platforms",
+                            "icon": "neurology",
+                            "items": [
+                                "Azure OpenAI",
+                                "AWS Bedrock",
+                                "Google Gemini",
+                                "Anthropic Claude"
+                            ]
+                        },
+                        {
+                            "category": "Agent Frameworks",
+                            "icon": "smart_toy",
+                            "items": [
+                                "LangGraph",
+                                "Semantic Kernel",
+                                "LlamaIndex",
+                                "Python FastAPI"
+                            ]
+                        },
+                        {
+                            "category": "Vector & Data",
+                            "icon": "database",
+                            "items": [
+                                "pgvector",
+                                "Azure AI Search",
+                                "Pinecone",
+                                "Qdrant"
+                            ]
+                        },
+                        {
+                            "category": "LLMOps & Evals",
+                            "icon": "monitoring",
+                            "items": [
+                                "LangSmith",
+                                "OpenTelemetry",
+                                "PromptFlow",
+                                "Guardrails AI"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Deploy Agentic AI",
+                        "title": "Build Production-Ready AI Agents for Your Business",
+                        "subtitle": "Book an AI architecture workshop with JIXO’s GenAI engineering leads."
+                    }
+                }
+            ]
+        },
+        {
+            "slug": "data",
+            "icon": "database",
+            "title": "Data",
+            "shortDescription": "Turn fragmented raw data into a single source of truth with modern lakehouses and real-time analytics.",
+            "heroTitle": "Modern Data Engineering, Analytics & Governance",
+            "heroSubtitle": "Build scalable lakehouses, automated ETL/ELT pipelines, and executive BI platforms that power confident decisions.",
+            "services": [
+                {
+                    "slug": "data-engineering",
+                    "icon": "schema",
+                    "title": "Data Engineering",
+                    "shortDescription": "ETL/ELT pipelines, cloud lakehouses & real-time data integration.",
+                    "heroTitle": "Scalable Data Engineering & Cloud Lakehouses",
+                    "heroSubtitle": "Ingest, transform, and serve reliable batch and streaming data across unified cloud lakehouse architectures.",
+                    "capabilities": [
+                        {
+                            "icon": "schema",
+                            "title": "Automated ETL / ELT Pipelines",
+                            "description": "Resilient, idempotent ingestion pipelines connecting SaaS, ERP, and operational databases.",
+                            "highlights": [
+                                "Change Data Capture (CDC)",
+                                "dbt Transformations",
+                                "Automated Schema Evolution"
+                            ]
+                        },
+                        {
+                            "icon": "storage",
+                            "title": "Cloud Data Lakehouse Architecture",
+                            "description": "Unify structured warehousing and unstructured data lakes on open table formats.",
+                            "highlights": [
+                                "Delta Lake & Apache Iceberg",
+                                "Medallion Architecture",
+                                "Compute/Storage Separation"
+                            ]
+                        },
+                        {
+                            "icon": "bolt",
+                            "title": "Real-Time Streaming Analytics",
+                            "description": "Process clickstreams, IoT telemetry, and financial events in sub-second windows.",
+                            "highlights": [
+                                "Apache Kafka & Spark Streaming",
+                                "Event-Driven Data Products",
+                                "SLA Monitoring"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Data Landscape Audit",
+                            "description": "Catalog source systems, latency SLAs, and data quality bottlenecks."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Lakehouse Blueprint",
+                            "description": "Design bronze/silver/gold data models and governance controls."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Pipeline Engineering",
+                            "description": "Build tested, version-controlled ingestion and transformation flows."
+                        },
+                        {
+                            "step": "04",
+                            "title": "DataOps & Observability",
+                            "description": "Automated freshness alerts, lineage tracking, and cost tuning."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Lakehouse & Warehouse",
+                            "icon": "database",
+                            "items": [
+                                "Snowflake",
+                                "Databricks",
+                                "Microsoft Fabric",
+                                "BigQuery"
+                            ]
+                        },
+                        {
+                            "category": "Transform & Orchestrate",
+                            "icon": "schema",
+                            "items": [
+                                "dbt",
+                                "Apache Airflow",
+                                "Azure Data Factory",
+                                "Spark"
+                            ]
+                        },
+                        {
+                            "category": "Streaming",
+                            "icon": "bolt",
+                            "items": [
+                                "Apache Kafka",
+                                "AWS Kinesis",
+                                "Azure Event Hubs"
+                            ]
+                        },
+                        {
+                            "category": "BI & Consumption",
+                            "icon": "analytics",
+                            "items": [
+                                "Power BI",
+                                "Tableau",
+                                "Looker",
+                                "REST Data APIs"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Unify Your Data",
+                        "title": "Architect a Modern Cloud Data Platform",
+                        "subtitle": "Talk to our data engineering leads to modernize your pipelines and lakehouse."
+                    }
+                }
+            ]
+        },
+        {
+            "slug": "cloud",
+            "icon": "cloud",
+            "title": "Cloud",
+            "shortDescription": "Migrate, optimize, and manage resilient AWS, Azure, and multi-cloud environments.",
+            "heroTitle": "Cloud Architecture, Migration & Managed Operations",
+            "heroSubtitle": "Accelerate cloud adoption with Well-Architected landing zones, FinOps cost optimization, and 24/7 reliability engineering.",
+            "services": [
+                {
+                    "slug": "managed-cloud-services",
+                    "icon": "cloud_sync",
+                    "title": "Managed Cloud Services",
+                    "shortDescription": "Multi-cloud reliability, observability, FinOps & 24/7 operational support.",
+                    "heroTitle": "24/7 Managed Cloud & Site Reliability Operations",
+                    "heroSubtitle": "Keep your AWS, Azure, and hybrid workloads secure, patched, cost-optimized, and highly available around the clock.",
+                    "capabilities": [
+                        {
+                            "icon": "monitoring",
+                            "title": "Full-Stack Cloud Observability",
+                            "description": "Proactive telemetry across infrastructure, containers, and application endpoints.",
+                            "highlights": [
+                                "Unified Metrics & Traces",
+                                "Automated Incident Triage",
+                                "SLA / SLO Dashboards"
+                            ]
+                        },
+                        {
+                            "icon": "savings",
+                            "title": "Cloud FinOps & Cost Optimization",
+                            "description": "Eliminate idle spend through right-sizing, reserved capacity, and automated scaling.",
+                            "highlights": [
+                                "20–35% Typical Spend Reduction",
+                                "Tagging & Chargeback",
+                                "Autoscaling Policies"
+                            ]
+                        },
+                        {
+                            "icon": "admin_panel_settings",
+                            "title": "Patching, Backup & Disaster Recovery",
+                            "description": "Automated OS/container patching and tested multi-region failover runbooks.",
+                            "highlights": [
+                                "Zero-Downtime Patching",
+                                "RPO / RTO Compliance",
+                                "Automated DR Drills"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Well-Architected Assessment",
+                            "description": "Review reliability, security, cost, and operational readiness."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Telemetry & Runbook Setup",
+                            "description": "Instrument alerts, escalation paths, and automated remediation."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Managed Transition",
+                            "description": "Seamless operational handover with zero disruption to live workloads."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Continuous FinOps & SRE",
+                            "description": "Monthly cost optimization reviews and ongoing reliability tuning."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Cloud Platforms",
+                            "icon": "cloud",
+                            "items": [
+                                "Microsoft Azure",
+                                "AWS",
+                                "Google Cloud"
+                            ]
+                        },
+                        {
+                            "category": "IaC & Automation",
+                            "icon": "terminal",
+                            "items": [
+                                "Terraform",
+                                "Bicep",
+                                "Ansible",
+                                "GitHub Actions"
+                            ]
+                        },
+                        {
+                            "category": "Containers",
+                            "icon": "deployed_code",
+                            "items": [
+                                "Kubernetes (AKS / EKS)",
+                                "Docker",
+                                "Helm"
+                            ]
+                        },
+                        {
+                            "category": "Observability",
+                            "icon": "monitoring",
+                            "items": [
+                                "Azure Monitor",
+                                "CloudWatch",
+                                "Datadog",
+                                "Grafana"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Optimize Cloud Ops",
+                        "title": "Maximize Reliability and Reduce Cloud Waste",
+                        "subtitle": "Schedule a Well-Architected and FinOps review with our cloud leads."
+                    }
+                }
+            ]
+        },
+        {
+            "slug": "business-process-operations",
+            "icon": "business_center",
+            "title": "Business Process Operations",
+            "shortDescription": "Dedicated engineering specialists, operational delivery pods, and continuous system optimization.",
+            "heroTitle": "Agile Operational Delivery Pods & Professional Services",
+            "heroSubtitle": "Scale your engineering and operational capacity rapidly with vetted specialists embedded seamlessly into your workflows.",
+            "services": [
+                {
+                    "slug": "professional-services",
+                    "icon": "support_agent",
+                    "title": "Professional Services",
+                    "shortDescription": "Dedicated specialists & cross-functional operational delivery pods.",
+                    "heroTitle": "Dedicated Specialists & Operational Delivery Pods",
+                    "heroSubtitle": "Augment your internal teams with seasoned architects, full-stack developers, QA automation engineers, and cloud specialists.",
+                    "capabilities": [
+                        {
+                            "icon": "groups",
+                            "title": "Cross-Functional Delivery Pods",
+                            "description": "Self-contained agile squads aligned to your sprint cadence, tooling, and KPIs.",
+                            "highlights": [
+                                "Rapid 1–2 Week Onboarding",
+                                "Tech Lead Oversight",
+                                "Outcome-Driven Velocity"
+                            ]
+                        },
+                        {
+                            "icon": "support_agent",
+                            "title": "L2/L3 Application & Ops Support",
+                            "description": "Structured incident management, root-cause analysis, and continuous enhancement.",
+                            "highlights": [
+                                "SLA-Backed Response",
+                                "Knowledge Base Documentation",
+                                "Proactive Bug Triage"
+                            ]
+                        },
+                        {
+                            "icon": "school",
+                            "title": "Advisory & Capability Enablement",
+                            "description": "Upskill internal teams through pair programming, architecture reviews, and playbooks.",
+                            "highlights": [
+                                "Hands-On Enablement",
+                                "Reference Templates",
+                                "Governance Frameworks"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Role & Skill Alignment",
+                            "description": "Define technical stack requirements, team topology, and KPIs."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Specialist Matching",
+                            "description": "Curate vetted engineers and leads matched to your domain."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Embedded Onboarding",
+                            "description": "Integrate directly into your repos, Agile ceremonies, and security policies."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Continuous Governance",
+                            "description": "Regular sprint health reviews and flexible capacity scaling."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Engineering Roles",
+                            "icon": "code",
+                            "items": [
+                                "Solution Architects",
+                                "Full-Stack Engineers",
+                                "AI / Data Engineers",
+                                "Cloud SREs"
+                            ]
+                        },
+                        {
+                            "category": "Delivery Practices",
+                            "icon": "sync",
+                            "items": [
+                                "Scrum / Kanban",
+                                "DevSecOps",
+                                "ITIL Service Ops"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Scale Your Team",
+                        "title": "Assemble Your Dedicated JIXO Delivery Pod",
+                        "subtitle": "Tell us about your roadmap and talent needs to get matched within days."
+                    }
+                }
+            ]
+        }
+    ]
+}
