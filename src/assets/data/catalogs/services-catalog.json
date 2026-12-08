@@ -1,7 +1,7 @@
 {
   "label": "Services",
   "_symbol": "design_services",
-  "fullScreen": false,
+  "symbolColor": "#2563eb",
   "columns": 3,
   "groups": [
     {

@@ -10,26 +10,8 @@
         <span>{{ config.label }}</span>
     </a>
 
-    <div class="dropdown-menu w-100 border-0 rounded-0 mt-0 mega-menu-panel" [ngClass]="config.panelClass || ''" [class.mega-menu-fullscreen]="isFullScreen" [class.show]="isOpen">
+    <div class="dropdown-menu w-100 border-0 rounded-0 mt-0 mega-menu-panel" [ngClass]="config.panelClass || ''" [class.show]="isOpen">
         <div class="container-fluid px-4 px-xl-5">
-
-            @if (isFullScreen) {
-            <div class="mega-fullscreen-header d-flex align-items-center justify-content-between pb-3 mb-4">
-                <div class="d-flex align-items-center gap-2">
-                    @if (config.symbol) {
-                    <span class="material-symbols-outlined mega-fullscreen-icon" aria-hidden="true">
-                        {{ config.symbol }}
-                    </span>
-                    }
-                    <h5 class="mega-fullscreen-title mb-0">{{ config.label }}</h5>
-                </div>
-
-                <button type="button" class="mega-fullscreen-close" (click)="close()" aria-label="Close menu" title="Close">
-                    <span class="material-symbols-outlined" aria-hidden="true">close</span>
-                </button>
-            </div>
-            }
-
             <div class="row g-4 align-items-start">
 
                 <div [ngClass]="groupsColumnClass">
