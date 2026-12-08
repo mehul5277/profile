@@ -1,3 +1,8 @@
+:root,
+.navbar {
+  --jixo-navbar-height: 64px;
+}
+
 /* 1. Hide the X by default when the menu is closed */
 .navbar-toggler.collapsed .custom-close {
   display: none;
