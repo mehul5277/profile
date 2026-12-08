@@ -67,7 +67,7 @@
         {
           "label": "GenAI and Autonomous Agents Services",
           "description": "Task-driven agents, RAG pipelines & workflow automation",
-          "route": "/services/ai-automation/genai-agents",
+          "route": "/services/ai-automation/genai-autonomous-agents",
           "symbol": "smart_toy",
           "symbolColor": "#7c3aed",
           "symbolBg": "rgba(124, 58, 237, 0.1)",
@@ -76,7 +76,7 @@
         {
           "label": "AIOps Autonomous Operations",
           "description": "Predictive incident triage & self-healing ops",
-          "route": "/services/ai-automation/aiops",
+          "route": "/services/ai-automation/intelligent-process-automation",
           "symbol": "monitoring",
           "symbolColor": "#2563eb",
           "symbolBg": "rgba(37, 99, 235, 0.1)"
@@ -84,7 +84,7 @@
         {
           "label": "AI Governance, Ethics & Compliance Consulting",
           "description": "Policy alignment, auditability & risk controls",
-          "route": "/services/ai-automation/ai-governance",
+          "route": "/services/ai-automation/ai-governance-llmops",
           "symbol": "gavel",
           "symbolColor": "#b45309",
           "symbolBg": "rgba(180, 83, 9, 0.1)"
@@ -92,7 +92,7 @@
         {
           "label": "AI and Machine Learning",
           "description": "Custom predictive models & ML lifecycle engineering",
-          "route": "/services/ai-automation/ai-ml",
+          "route": "/services/ai-automation/predictive-ml-forecasting",
           "symbol": "psychology",
           "symbolColor": "#9333ea",
           "symbolBg": "rgba(147, 51, 234, 0.1)"
@@ -131,7 +131,7 @@
         {
           "label": "Data Governance & Compliance",
           "description": "Lineage, quality rules, access & privacy controls",
-          "route": "/services/data/governance-compliance",
+          "route": "/services/data/data-governance-quality",
           "symbol": "policy",
           "symbolColor": "#4f46e5",
           "symbolBg": "rgba(79, 70, 229, 0.1)"

@@ -290,6 +290,21 @@
                     "shortDescription": "End-to-end digital product build, MVP launch & continuous feature iteration.",
                     "heroTitle": "End-to-End Digital Product Engineering",
                     "heroSubtitle": "Take new digital products from concept and rapid MVP validation to multi-tenant SaaS scale with dedicated cross-functional squads.",
+                    "architectureLayers": [
+                        {
+                            "tag": "Product Experience",
+                            "items": "Multi-Tenant Web & Mobile · Onboarding · Analytics"
+                        },
+                        {
+                            "tag": "SaaS Control Plane",
+                            "items": "Tenant Isolation · Subscription Billing · Feature Flags",
+                            "featured": true
+                        },
+                        {
+                            "tag": "Scalable Cloud Core",
+                            "items": "Auto-Scaling Microservices · Managed Databases · Telemetry"
+                        }
+                    ],
                     "capabilities": [
                         {
                             "icon": "rocket_launch",
@@ -359,7 +374,7 @@
                             "category": "Backend",
                             "icon": "dns",
                             "items": [
-                                ".NET",
+                                ".NET 9",
                                 "Node.js",
                                 "Python",
                                 "PostgreSQL"
@@ -613,17 +628,17 @@
             "slug": "ai-automation",
             "icon": "neurology",
             "title": "AI & Automation",
-            "shortDescription": "Eliminate operational bottlenecks with autonomous AI agents, RAG pipelines, and predictive ML models.",
+            "shortDescription": "Eliminate operational bottlenecks with autonomous AI agents, enterprise RAG pipelines, intelligent automation, and predictive ML models.",
             "heroTitle": "Autonomous AI & Intelligent Automation at Scale",
-            "heroSubtitle": "Move beyond manual workflows with production-grade GenAI agents, governed RAG knowledge systems, and predictive machine learning.",
+            "heroSubtitle": "Move beyond manual workflows with production-grade GenAI agents, governed RAG knowledge systems, intelligent process automation, and predictive machine learning.",
             "services": [
                 {
                     "slug": "genai-autonomous-agents",
                     "icon": "smart_toy",
-                    "title": "GenAI and Autonomous Agents Services",
-                    "shortDescription": "Task-driven agents, RAG pipelines & multi-step workflow automation.",
+                    "title": "GenAI & Autonomous Agents Services",
+                    "shortDescription": "Task-driven autonomous agents, multi-step workflow orchestration & enterprise copilots.",
                     "heroTitle": "GenAI & Autonomous Agent Engineering",
-                    "heroSubtitle": "Design and deploy intelligent agents that reason, plan, and execute complex multi-step workflows securely across your enterprise data.",
+                    "heroSubtitle": "Design and deploy intelligent agents that reason, plan, and execute complex multi-step workflows securely across your enterprise systems.",
                     "architectureLayers": [
                         {
                             "tag": "Agent Orchestration",
@@ -643,31 +658,31 @@
                         {
                             "icon": "smart_toy",
                             "title": "Autonomous Workflow Agents",
-                            "description": "Agents equipped with governed API tools to automate triage, research, and operations.",
+                            "description": "Agents equipped with governed API tools to automate ticket triage, research, and back-office operations.",
                             "highlights": [
-                                "Multi-Step Reasoning",
+                                "Multi-Step Reasoning & Planning",
                                 "Human-in-the-Loop Approvals",
-                                "Audit Logging"
-                            ]
-                        },
-                        {
-                            "icon": "manage_search",
-                            "title": "Enterprise RAG Knowledge Pipelines",
-                            "description": "Ground LLM responses in proprietary documents with source citations and RBAC filtering.",
-                            "highlights": [
-                                "Hybrid Semantic Search",
-                                "Document Ingestion Pipelines",
-                                "Hallucination Guardrails"
+                                "Complete Audit Logging"
                             ]
                         },
                         {
                             "icon": "forum",
                             "title": "Custom Enterprise Copilots",
-                            "description": "Embed conversational assistants directly inside internal portals and customer apps.",
+                            "description": "Embed context-aware conversational assistants directly inside internal portals and customer apps.",
                             "highlights": [
-                                "Context-Aware Actions",
+                                "Role-Aware Action Execution",
                                 "Streaming UI Experiences",
                                 "Latency & Token Optimization"
+                            ]
+                        },
+                        {
+                            "icon": "hub",
+                            "title": "Multi-Agent Orchestration",
+                            "description": "Coordinate specialized supervisor and worker agents across complex cross-departmental pipelines.",
+                            "highlights": [
+                                "Deterministic State Graphs",
+                                "Fallback & Retry Policies",
+                                "API & Webhook Connectors"
                             ]
                         }
                     ],
@@ -675,22 +690,22 @@
                         {
                             "step": "01",
                             "title": "Use-Case & ROI Scoping",
-                            "description": "Identify high-leverage workflows and define accuracy benchmarks."
+                            "description": "Identify high-leverage workflows and define accuracy and latency benchmarks."
                         },
                         {
                             "step": "02",
-                            "title": "RAG & Agent Prototyping",
-                            "description": "Connect knowledge sources, tool APIs, and safety guardrails."
+                            "title": "Agent & Tool Prototyping",
+                            "description": "Connect knowledge sources, governed tool APIs, and safety guardrails."
                         },
                         {
                             "step": "03",
                             "title": "Evals & Red-Teaming",
-                            "description": "Validate groundedness, latency, and prompt-injection resilience."
+                            "description": "Validate groundedness, hallucination resistance, and prompt security."
                         },
                         {
                             "step": "04",
                             "title": "Production LLMOps",
-                            "description": "Deploy with token telemetry, cost controls, and continuous feedback."
+                            "description": "Deploy with token telemetry, cost controls, and continuous feedback loops."
                         }
                     ],
                     "techStack": [
@@ -715,7 +730,7 @@
                             ]
                         },
                         {
-                            "category": "Vector & Data",
+                            "category": "Vector & Memory",
                             "icon": "database",
                             "items": [
                                 "pgvector",
@@ -740,6 +755,435 @@
                         "title": "Build Production-Ready AI Agents for Your Business",
                         "subtitle": "Book an AI architecture workshop with JIXO’s GenAI engineering leads."
                     }
+                },
+                {
+                    "slug": "enterprise-rag-knowledge-systems",
+                    "icon": "manage_search",
+                    "title": "Enterprise RAG & Knowledge Systems",
+                    "shortDescription": "Secure retrieval-augmented generation grounded in your proprietary documents with verifiable citations.",
+                    "heroTitle": "Governed Enterprise RAG & Knowledge Intelligence",
+                    "heroSubtitle": "Unlock institutional knowledge across PDFs, wikis, databases, and SharePoint with permission-aware semantic search and zero-hallucination citations.",
+                    "capabilities": [
+                        {
+                            "icon": "manage_search",
+                            "title": "Hybrid Semantic & Keyword Search",
+                            "description": "Combine vector embeddings with lexical search and rerankers for high-precision retrieval.",
+                            "highlights": [
+                                "Multi-Modal Document Parsing",
+                                "Semantic Chunking Strategies",
+                                "Cross-Encoder Reranking"
+                            ]
+                        },
+                        {
+                            "icon": "lock_person",
+                            "title": "Document-Level Access Control",
+                            "description": "Enforce existing Entra ID, SharePoint, and database permissions on every retrieved chunk.",
+                            "highlights": [
+                                "Identity-Trimmed Search",
+                                "PII Redaction Pipelines",
+                                "Private VPC Deployment"
+                            ]
+                        },
+                        {
+                            "icon": "fact_check",
+                            "title": "Citation & Groundedness Verification",
+                            "description": "Eliminate guesswork with clickable source passages and automated faithfulness scoring.",
+                            "highlights": [
+                                "Paragraph-Level Citations",
+                                "Automated Retrieval Evals",
+                                "Zero-Data-Retention APIs"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Corpus & Security Audit",
+                            "description": "Map document repositories, formats, update frequencies, and ACL rules."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Ingestion & Indexing Pipeline",
+                            "description": "Build automated parsing, embedding, and incremental sync workflows."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Retrieval & Answer Tuning",
+                            "description": "Benchmark recall@k, citation accuracy, and response latency."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Enterprise Rollout",
+                            "description": "Integrate into web portals or Teams/Slack with drift monitoring."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Vector Databases",
+                            "icon": "database",
+                            "items": [
+                                "Azure AI Search",
+                                "pgvector",
+                                "Qdrant",
+                                "Weaviate"
+                            ]
+                        },
+                        {
+                            "category": "Document Parsing",
+                            "icon": "description",
+                            "items": [
+                                "Azure Document Intelligence",
+                                "Unstructured",
+                                "LlamaParse"
+                            ]
+                        },
+                        {
+                            "category": "Orchestration",
+                            "icon": "schema",
+                            "items": [
+                                "LlamaIndex",
+                                "LangChain",
+                                "Python",
+                                ".NET"
+                            ]
+                        },
+                        {
+                            "category": "Evaluation",
+                            "icon": "analytics",
+                            "items": [
+                                "RAGAS",
+                                "TruLens",
+                                "OpenTelemetry"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Unlock Enterprise Knowledge",
+                        "title": "Turn Static Documents into Instant, Trusted Answers",
+                        "subtitle": "Connect with our AI architects to design a secure RAG platform."
+                    }
+                },
+                {
+                    "slug": "intelligent-process-automation",
+                    "icon": "precision_manufacturing",
+                    "title": "Intelligent Process Automation (IPA)",
+                    "shortDescription": "AI-powered document extraction, automated approvals & end-to-end workflow orchestration.",
+                    "heroTitle": "Intelligent Process Automation & Document AI",
+                    "heroSubtitle": "Combine AI reasoning, intelligent document processing (IDP), and event-driven APIs to automate high-volume operational workflows.",
+                    "capabilities": [
+                        {
+                            "icon": "document_scanner",
+                            "title": "Intelligent Document Processing (IDP)",
+                            "description": "Extract, classify, and validate structured data from invoices, contracts, claims, and forms.",
+                            "highlights": [
+                                "99%+ Field Extraction Accuracy",
+                                "Layout & Table Understanding",
+                                "Automated ERP Posting"
+                            ]
+                        },
+                        {
+                            "icon": "account_tree",
+                            "title": "End-to-End Workflow Orchestration",
+                            "description": "Replace manual handoffs across email, spreadsheets, and legacy apps with resilient automated flows.",
+                            "highlights": [
+                                "API-First Automation",
+                                "Exception Triage Queues",
+                                "SLA Escalation Rules"
+                            ]
+                        },
+                        {
+                            "icon": "rule",
+                            "title": "AI-Assisted Decision Routing",
+                            "description": "Classify incoming requests, detect anomalies, and route approvals automatically.",
+                            "highlights": [
+                                "Confidence-Based Routing",
+                                "Audit-Ready Decision Logs",
+                                "Continuous Model Feedback"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Process Mining & Audit",
+                            "description": "Quantify manual touchpoints, cycle times, and automation ROI."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Workflow & Schema Design",
+                            "description": "Define extraction schemas, validation rules, and exception paths."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Automation & IDP Build",
+                            "description": "Integrate AI extractors, business rules, and downstream ERP/CRM APIs."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Hypercare & Scaling",
+                            "description": "Track straight-through processing (STP) rates and expand to new queues."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Document AI",
+                            "icon": "document_scanner",
+                            "items": [
+                                "Azure AI Document Intelligence",
+                                "AWS Textract",
+                                "Vision LLMs"
+                            ]
+                        },
+                        {
+                            "category": "Workflow & RPA",
+                            "icon": "precision_manufacturing",
+                            "items": [
+                                "Power Automate",
+                                "Temporal",
+                                "UiPath",
+                                "n8n"
+                            ]
+                        },
+                        {
+                            "category": "Integration",
+                            "icon": "hub",
+                            "items": [
+                                "REST / Webhooks",
+                                "Azure Service Bus",
+                                "SAP / Salesforce APIs"
+                            ]
+                        },
+                        {
+                            "category": "Monitoring",
+                            "icon": "monitoring",
+                            "items": [
+                                "Power BI",
+                                "Application Insights",
+                                "OpenTelemetry"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Automate Operations",
+                        "title": "Eliminate Repetitive Manual Processing Across Your Teams",
+                        "subtitle": "Schedule an automation discovery session to identify quick-win workflows."
+                    }
+                },
+                {
+                    "slug": "predictive-ml-forecasting",
+                    "icon": "trending_up",
+                    "title": "Predictive ML & Forecasting",
+                    "shortDescription": "Demand forecasting, churn prediction, anomaly detection & custom machine learning models.",
+                    "heroTitle": "Predictive Machine Learning & Decision Intelligence",
+                    "heroSubtitle": "Transform historical operational data into accurate demand forecasts, risk scores, and real-time anomaly alerts.",
+                    "capabilities": [
+                        {
+                            "icon": "show_chart",
+                            "title": "Demand, Revenue & Capacity Forecasting",
+                            "description": "Multi-horizon time-series models tailored to seasonality, promotions, and supply constraints.",
+                            "highlights": [
+                                "Multi-Horizon Time-Series",
+                                "What-If Scenario Simulation",
+                                "Automated Retraining"
+                            ]
+                        },
+                        {
+                            "icon": "person_alert",
+                            "title": "Customer Churn & Propensity Scoring",
+                            "description": "Identify at-risk accounts and next-best-action opportunities before revenue is lost.",
+                            "highlights": [
+                                "Feature Store Pipelines",
+                                "Explainable SHAP Insights",
+                                "CRM Score Sync"
+                            ]
+                        },
+                        {
+                            "icon": "warning",
+                            "title": "Real-Time Anomaly & Fraud Detection",
+                            "description": "Detect operational outliers, equipment degradation, and suspicious transactions in milliseconds.",
+                            "highlights": [
+                                "Streaming Inference APIs",
+                                "Low False-Positive Tuning",
+                                "Automated Alerting"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Problem Framing & Data Audit",
+                            "description": "Define target KPIs, prediction horizons, and feature availability."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Feature Engineering & Modeling",
+                            "description": "Train, benchmark, and explain candidate ML architectures."
+                        },
+                        {
+                            "step": "03",
+                            "title": "MLOps Pipeline Deployment",
+                            "description": "Package models as scalable batch or real-time REST endpoints."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Drift & Accuracy Governance",
+                            "description": "Monitor data drift, model decay, and automated retraining triggers."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "ML & Deep Learning",
+                            "icon": "neurology",
+                            "items": [
+                                "Python",
+                                "PyTorch",
+                                "Scikit-Learn",
+                                "XGBoost",
+                                "LightGBM"
+                            ]
+                        },
+                        {
+                            "category": "MLOps Platforms",
+                            "icon": "settings_suggest",
+                            "items": [
+                                "Azure Machine Learning",
+                                "AWS SageMaker",
+                                "Databricks MLflow"
+                            ]
+                        },
+                        {
+                            "category": "Feature & Data",
+                            "icon": "database",
+                            "items": [
+                                "Snowflake",
+                                "Feast",
+                                "Apache Spark",
+                                "PostgreSQL"
+                            ]
+                        },
+                        {
+                            "category": "Serving",
+                            "icon": "api",
+                            "items": [
+                                "FastAPI",
+                                "ONNX Runtime",
+                                "Kubernetes",
+                                "Docker"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Predict With Confidence",
+                        "title": "Turn Historical Data into Forward-Looking Advantage",
+                        "subtitle": "Discuss your forecasting or predictive modeling use cases with our ML team."
+                    }
+                },
+                {
+                    "slug": "ai-governance-llmops",
+                    "icon": "admin_panel_settings",
+                    "title": "AI Governance, Security & LLMOps",
+                    "shortDescription": "Model evaluation, guardrails, cost governance & enterprise AI compliance frameworks.",
+                    "heroTitle": "Enterprise AI Governance, Guardrails & LLMOps",
+                    "heroSubtitle": "Scale generative and predictive AI safely across business units with centralized model gateways, automated guardrails, and FinOps cost visibility.",
+                    "capabilities": [
+                        {
+                            "icon": "shield_lock",
+                            "title": "AI Safety Guardrails & PII Protection",
+                            "description": "Inspect prompts and completions in real time to block prompt injection, toxicity, and data leaks.",
+                            "highlights": [
+                                "Real-Time PII Masking",
+                                "Prompt Injection Defense",
+                                "Topic & Policy Filtering"
+                            ]
+                        },
+                        {
+                            "icon": "hub",
+                            "title": "Centralized AI Gateway & Routing",
+                            "description": "Manage model keys, rate limits, fallback providers, and semantic caching from one control plane.",
+                            "highlights": [
+                                "Multi-Model Failover",
+                                "Semantic Response Caching",
+                                "Departmental Token Quotas"
+                            ]
+                        },
+                        {
+                            "icon": "verified",
+                            "title": "Continuous Evals & Audit Readiness",
+                            "description": "Track quality, latency, and regulatory compliance across every model version in production.",
+                            "highlights": [
+                                "Automated Regression Evals",
+                                "EU AI Act & NIST Alignment",
+                                "Full Traceability"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "AI Risk & Readiness Assessment",
+                            "description": "Review shadow AI usage, data privacy boundaries, and compliance gaps."
+                        },
+                        {
+                            "step": "02",
+                            "title": "AI Gateway & Guardrail Setup",
+                            "description": "Deploy centralized model routing, PII redaction, and quota controls."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Evaluation Harness Integration",
+                            "description": "Automate quality benchmarks on every prompt or model update."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Ongoing LLMOps & FinOps",
+                            "description": "Continuous token cost optimization, drift alerts, and audit reporting."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "AI Gateways",
+                            "icon": "api",
+                            "items": [
+                                "Azure APIM AI Gateway",
+                                "LiteLLM",
+                                "Kong AI Gateway",
+                                "Portkey"
+                            ]
+                        },
+                        {
+                            "category": "Guardrails & Safety",
+                            "icon": "security",
+                            "items": [
+                                "Azure AI Content Safety",
+                                "NVIDIA NeMo Guardrails",
+                                "Presidio PII"
+                            ]
+                        },
+                        {
+                            "category": "Observability & Evals",
+                            "icon": "monitoring",
+                            "items": [
+                                "LangSmith",
+                                "Langfuse",
+                                "OpenTelemetry",
+                                "Arize Phoenix"
+                            ]
+                        },
+                        {
+                            "category": "Frameworks",
+                            "icon": "verified",
+                            "items": [
+                                "NIST AI RMF",
+                                "ISO/IEC 42001",
+                                "SOC 2"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Scale AI Responsibly",
+                        "title": "Establish Guardrails and Visibility Across All AI Workloads",
+                        "subtitle": "Talk to our AI platform leads about deploying an enterprise AI gateway."
+                    }
                 }
             ]
         },
@@ -747,7 +1191,7 @@
             "slug": "data",
             "icon": "database",
             "title": "Data",
-            "shortDescription": "Turn fragmented raw data into a single source of truth with modern lakehouses and real-time analytics.",
+            "shortDescription": "Turn fragmented raw data into a single source of truth with modern lakehouses, analytics, and governance.",
             "heroTitle": "Modern Data Engineering, Analytics & Governance",
             "heroSubtitle": "Build scalable lakehouses, automated ETL/ELT pipelines, and executive BI platforms that power confident decisions.",
             "services": [
@@ -758,6 +1202,21 @@
                     "shortDescription": "ETL/ELT pipelines, cloud lakehouses & real-time data integration.",
                     "heroTitle": "Scalable Data Engineering & Cloud Lakehouses",
                     "heroSubtitle": "Ingest, transform, and serve reliable batch and streaming data across unified cloud lakehouse architectures.",
+                    "architectureLayers": [
+                        {
+                            "tag": "Consumption & BI Layer",
+                            "items": "Power BI · Executive Dashboards · Data APIs · ML Feature Stores"
+                        },
+                        {
+                            "tag": "Medallion Lakehouse Core",
+                            "items": "Bronze Raw · Silver Cleansed · Gold Curated (Delta / Iceberg)",
+                            "featured": true
+                        },
+                        {
+                            "tag": "Ingestion & Streaming",
+                            "items": "CDC Connectors · Apache Kafka · dbt · Airflow Orchestration"
+                        }
+                    ],
                     "capabilities": [
                         {
                             "icon": "schema",
@@ -858,6 +1317,203 @@
                         "title": "Architect a Modern Cloud Data Platform",
                         "subtitle": "Talk to our data engineering leads to modernize your pipelines and lakehouse."
                     }
+                },
+                {
+                    "slug": "business-intelligence-analytics",
+                    "icon": "analytics",
+                    "title": "Business Intelligence & Visual Analytics",
+                    "shortDescription": "Self-service BI, executive KPI scorecards & semantic data modeling.",
+                    "heroTitle": "Self-Service Business Intelligence & Visual Analytics",
+                    "heroSubtitle": "Empower every business unit with governed semantic models, interactive Power BI & Tableau dashboards, and real-time operational scorecards.",
+                    "capabilities": [
+                        {
+                            "icon": "dashboard",
+                            "title": "Executive Dashboards & KPI Scorecards",
+                            "description": "Design high-clarity analytical views tied directly to financial and operational metrics.",
+                            "highlights": [
+                                "Role-Based Drilldowns",
+                                "Mobile-Ready BI Reports",
+                                "Automated Alert Thresholds"
+                            ]
+                        },
+                        {
+                            "icon": "hub",
+                            "title": "Governed Semantic Layer Design",
+                            "description": "Eliminate conflicting spreadsheet metrics with certified enterprise data models.",
+                            "highlights": [
+                                "Single Source of Truth KPIs",
+                                "Row-Level Security (RLS)",
+                                "Sub-Second Query Caching"
+                            ]
+                        },
+                        {
+                            "icon": "integration_instructions",
+                            "title": "Embedded Customer Analytics",
+                            "description": "Deliver white-labeled interactive analytics directly inside your SaaS or client portals.",
+                            "highlights": [
+                                "Power BI / Looker Embedded",
+                                "Tenant-Isolated Security",
+                                "Custom Visual Branding"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "KPI & Stakeholder Alignment",
+                            "description": "Define metric definitions, grain, and decision workflows."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Semantic Modeling",
+                            "description": "Build star-schema data marts and row-level security policies."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Dashboard UX & Build",
+                            "description": "Craft intuitive, fast-loading visual reports with user feedback."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Enablement & Adoption",
+                            "description": "Train power users and establish BI governance standards."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "BI Platforms",
+                            "icon": "analytics",
+                            "items": [
+                                "Microsoft Power BI",
+                                "Tableau",
+                                "Looker",
+                                "Fabric"
+                            ]
+                        },
+                        {
+                            "category": "Semantic & Modeling",
+                            "icon": "schema",
+                            "items": [
+                                "dbt Semantic Layer",
+                                "DAX",
+                                "Cube",
+                                "Snowflake"
+                            ]
+                        },
+                        {
+                            "category": "Data Warehouses",
+                            "icon": "database",
+                            "items": [
+                                "Azure Synapse",
+                                "Snowflake",
+                                "BigQuery",
+                                "Redshift"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Data-Driven Decisions",
+                        "title": "Deliver Trusted Self-Service Analytics Across Your Organization",
+                        "subtitle": "Connect with our BI architects to modernize your reporting ecosystem."
+                    }
+                },
+                {
+                    "slug": "data-governance-quality",
+                    "icon": "verified_user",
+                    "title": "Data Governance, Catalog & Quality",
+                    "shortDescription": "Automated data quality checks, lineage tracking, master data management & privacy compliance.",
+                    "heroTitle": "Enterprise Data Governance, Lineage & Quality",
+                    "heroSubtitle": "Build trust in every dataset with automated quality validation, end-to-end column lineage, and regulatory privacy controls.",
+                    "capabilities": [
+                        {
+                            "icon": "fact_check",
+                            "title": "Automated Data Quality & Observability",
+                            "description": "Catch schema drift, null spikes, and freshness delays before they reach executive reports.",
+                            "highlights": [
+                                "Great Expectations & dbt Tests",
+                                "Anomaly Detection Alerts",
+                                "Automated Quarantine"
+                            ]
+                        },
+                        {
+                            "icon": "account_tree",
+                            "title": "Data Catalog & End-to-End Lineage",
+                            "description": "Give analysts and engineers full visibility into dataset ownership, definitions, and upstream sources.",
+                            "highlights": [
+                                "Column-Level Lineage",
+                                "Business Glossary",
+                                "Automated Metadata Harvesting"
+                            ]
+                        },
+                        {
+                            "icon": "privacy_tip",
+                            "title": "Data Privacy & Classification",
+                            "description": "Discover, tag, and mask PII/PHI automatically across cloud storage and warehouses.",
+                            "highlights": [
+                                "Dynamic Data Masking",
+                                "GDPR / PIPEDA / HIPAA Readiness",
+                                "Access Audit Trails"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Maturity & Compliance Audit",
+                            "description": "Assess data ownership, quality pain points, and privacy exposure."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Governance Framework",
+                            "description": "Establish stewardship roles, classification policies, and SLAs."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Catalog & Quality Automation",
+                            "description": "Deploy metadata catalogs, PII scanners, and pipeline assertions."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Continuous Stewardship",
+                            "description": "Track data health scorecards and compliance audits."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Catalog & Governance",
+                            "icon": "verified_user",
+                            "items": [
+                                "Microsoft Purview",
+                                "Unity Catalog",
+                                "Collibra",
+                                "DataHub"
+                            ]
+                        },
+                        {
+                            "category": "Data Quality",
+                            "icon": "fact_check",
+                            "items": [
+                                "Great Expectations",
+                                "dbt Tests",
+                                "Monte Carlo",
+                                "Soda"
+                            ]
+                        },
+                        {
+                            "category": "Security & Privacy",
+                            "icon": "security",
+                            "items": [
+                                "Dynamic Masking",
+                                "RBAC / ABAC",
+                                "Purview DLP"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Trust Your Data",
+                        "title": "Establish Automated Data Quality & Governance",
+                        "subtitle": "Schedule a data governance consultation with JIXO’s data leads."
+                    }
                 }
             ]
         },
@@ -870,11 +1526,222 @@
             "heroSubtitle": "Accelerate cloud adoption with Well-Architected landing zones, FinOps cost optimization, and 24/7 reliability engineering.",
             "services": [
                 {
+                    "slug": "cloud-migration-modernization",
+                    "icon": "cloud_upload",
+                    "title": "Cloud Migration & Landing Zones",
+                    "shortDescription": "Zero-downtime workload migration & Well-Architected multi-account landing zones.",
+                    "heroTitle": "Cloud Migration & Well-Architected Landing Zones",
+                    "heroSubtitle": "Migrate on-premise servers, databases, and applications to Azure or AWS with automated Infrastructure-as-Code and security-first governance.",
+                    "architectureLayers": [
+                        {
+                            "tag": "Workload & App Tier",
+                            "items": "AKS / EKS Kubernetes · App Services · Serverless Functions"
+                        },
+                        {
+                            "tag": "Landing Zone Governance",
+                            "items": "Hub-Spoke Networking · IAM Guardrails · Policy-as-Code",
+                            "featured": true
+                        },
+                        {
+                            "tag": "Hybrid Connectivity & IaC",
+                            "items": "ExpressRoute / Direct Connect · Terraform · Bicep"
+                        }
+                    ],
+                    "capabilities": [
+                        {
+                            "icon": "foundation",
+                            "title": "Enterprise Cloud Landing Zones",
+                            "description": "Establish secure multi-subscription or multi-account foundations with centralized networking and IAM.",
+                            "highlights": [
+                                "Hub-and-Spoke Network Topology",
+                                "Automated Policy Guardrails",
+                                "Centralized Logging & KMS"
+                            ]
+                        },
+                        {
+                            "icon": "cloud_upload",
+                            "title": "6R Workload Migration Execution",
+                            "description": "Rehost, replatform, or refactor workloads in structured migration waves with minimal downtime.",
+                            "highlights": [
+                                "Dependency & TCO Discovery",
+                                "Automated Cutover Runbooks",
+                                "Database & VM Replication"
+                            ]
+                        },
+                        {
+                            "icon": "terminal",
+                            "title": "Infrastructure-as-Code (IaC) Automation",
+                            "description": "Codify every network, cluster, and security policy in version-controlled Terraform or Bicep modules.",
+                            "highlights": [
+                                "Reusable Terraform Modules",
+                                "Drift Detection",
+                                "GitOps Provisioning"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Discovery & TCO Assessment",
+                            "description": "Inventory workloads, dependencies, and cloud readiness."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Landing Zone Foundation",
+                            "description": "Provision identity, networking, security, and IaC baselines."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Wave-Based Migration",
+                            "description": "Execute pilot and production migration waves with validation."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Optimize & Handover",
+                            "description": "Right-size resources, tune autoscaling, and train ops teams."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Cloud Providers",
+                            "icon": "cloud",
+                            "items": [
+                                "Microsoft Azure",
+                                "AWS",
+                                "Google Cloud"
+                            ]
+                        },
+                        {
+                            "category": "IaC & GitOps",
+                            "icon": "terminal",
+                            "items": [
+                                "Terraform",
+                                "Azure Bicep",
+                                "ArgoCD",
+                                "GitHub Actions"
+                            ]
+                        },
+                        {
+                            "category": "Migration Tooling",
+                            "icon": "cloud_upload",
+                            "items": [
+                                "Azure Migrate",
+                                "AWS MGN",
+                                "DMS",
+                                "Velero"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Accelerate Cloud Adoption",
+                        "title": "Plan Your Zero-Downtime Cloud Migration",
+                        "subtitle": "Book a cloud readiness and TCO assessment with our principal cloud architects."
+                    }
+                },
+                {
+                    "slug": "devops-platform-engineering",
+                    "icon": "deployed_code",
+                    "title": "DevOps & Platform Engineering",
+                    "shortDescription": "Internal developer platforms, Kubernetes orchestration & automated CI/CD pipelines.",
+                    "heroTitle": "DevOps Automation & Internal Developer Platforms",
+                    "heroSubtitle": "Empower engineering teams with self-service golden paths, resilient Kubernetes clusters, and automated deployment pipelines.",
+                    "capabilities": [
+                        {
+                            "icon": "sync",
+                            "title": "Automated CI/CD & GitOps Pipelines",
+                            "description": "Standardize build, security scan, and progressive delivery workflows across every repository.",
+                            "highlights": [
+                                "Blue-Green & Canary Deploys",
+                                "GitHub Actions & Azure DevOps",
+                                "Automated Rollbacks"
+                            ]
+                        },
+                        {
+                            "icon": "deployed_code",
+                            "title": "Kubernetes & Container Platforms",
+                            "description": "Design production-hardened AKS and EKS clusters with service mesh, autoscaling, and ingress control.",
+                            "highlights": [
+                                "AKS / EKS Architecture",
+                                "KEDA Event Autoscaling",
+                                "Helm & Kustomize"
+                            ]
+                        },
+                        {
+                            "icon": "developer_board",
+                            "title": "Internal Developer Portals (IDP)",
+                            "description": "Reduce cognitive load with self-service environment provisioning and standardized service templates.",
+                            "highlights": [
+                                "Golden-Path Templates",
+                                "Self-Service Ephemeral Envs",
+                                "Unified Service Catalog"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "DORA Metrics & Pipeline Audit",
+                            "description": "Measure deployment frequency, lead time, and recovery bottlenecks."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Platform Blueprint",
+                            "description": "Design cluster topology, GitOps workflows, and golden templates."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Pipeline & Cluster Build",
+                            "description": "Implement automated CI/CD, secrets management, and observability."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Developer Onboarding",
+                            "description": "Enable product squads with self-service docs and templates."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Containers & Mesh",
+                            "icon": "deployed_code",
+                            "items": [
+                                "Kubernetes",
+                                "Docker",
+                                "Helm",
+                                "Istio / Cilium"
+                            ]
+                        },
+                        {
+                            "category": "CI/CD & GitOps",
+                            "icon": "sync",
+                            "items": [
+                                "GitHub Actions",
+                                "Azure DevOps",
+                                "ArgoCD",
+                                "GitLab CI"
+                            ]
+                        },
+                        {
+                            "category": "IaC & Secrets",
+                            "icon": "key",
+                            "items": [
+                                "Terraform",
+                                "HashiCorp Vault",
+                                "External Secrets"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Ship 3x Faster",
+                        "title": "Modernize Your CI/CD & Kubernetes Platform",
+                        "subtitle": "Connect with our platform engineering leads to streamline software delivery."
+                    }
+                },
+                {
                     "slug": "managed-cloud-services",
                     "icon": "cloud_sync",
-                    "title": "Managed Cloud Services",
+                    "title": "Managed Cloud Services & FinOps",
                     "shortDescription": "Multi-cloud reliability, observability, FinOps & 24/7 operational support.",
-                    "heroTitle": "24/7 Managed Cloud & Site Reliability Operations",
+                    "heroTitle": "24/7 Managed Cloud, SRE & FinOps Operations",
                     "heroSubtitle": "Keep your AWS, Azure, and hybrid workloads secure, patched, cost-optimized, and highly available around the clock.",
                     "capabilities": [
                         {
@@ -989,7 +1856,7 @@
                 {
                     "slug": "professional-services",
                     "icon": "support_agent",
-                    "title": "Professional Services",
+                    "title": "Professional Services & Delivery Pods",
                     "shortDescription": "Dedicated specialists & cross-functional operational delivery pods.",
                     "heroTitle": "Dedicated Specialists & Operational Delivery Pods",
                     "heroSubtitle": "Augment your internal teams with seasoned architects, full-stack developers, QA automation engineers, and cloud specialists.",
@@ -1072,6 +1939,97 @@
                         "eyebrow": "Scale Your Team",
                         "title": "Assemble Your Dedicated JIXO Delivery Pod",
                         "subtitle": "Tell us about your roadmap and talent needs to get matched within days."
+                    }
+                },
+                {
+                    "slug": "managed-application-operations",
+                    "icon": "settings_suggest",
+                    "title": "Managed Application Operations (AMS)",
+                    "shortDescription": "Proactive application monitoring, release management & continuous SLA-backed maintenance.",
+                    "heroTitle": "Managed Application Operations & Continuous Enhancement",
+                    "heroSubtitle": "Free your core product teams to focus on innovation while JIXO manages production stability, security patching, and backlog enhancements.",
+                    "capabilities": [
+                        {
+                            "icon": "monitoring",
+                            "title": "Proactive APM & Incident Resolution",
+                            "description": "Detect latency spikes, API errors, and bottlenecks before end users are impacted.",
+                            "highlights": [
+                                "SLA-Backed Triage & MTTR",
+                                "Root-Cause Postmortems",
+                                "24/7 Escalation Coverage"
+                            ]
+                        },
+                        {
+                            "icon": "update",
+                            "title": "Dependency & Security Patch Management",
+                            "description": "Keep frameworks, runtimes, and third-party packages up to date without breaking changes.",
+                            "highlights": [
+                                "Angular / .NET / Node Upgrades",
+                                "CVE Vulnerability Remediation",
+                                "Automated Regression Runs"
+                            ]
+                        },
+                        {
+                            "icon": "tune",
+                            "title": "Minor Enhancements & Backlog Delivery",
+                            "description": "Continuous feature tweaks, reporting updates, and workflow improvements on predictable capacity.",
+                            "highlights": [
+                                "Flexible Monthly Burn-Down",
+                                "Release Notes & QA Sign-Off",
+                                "Documentation Maintenance"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Application Knowledge Transfer",
+                            "description": "Audit architecture, runbooks, monitoring, and open backlog."
+                        },
+                        {
+                            "step": "02",
+                            "title": "SLA & Telemetry Baseline",
+                            "description": "Configure synthetic checks, alerting thresholds, and ticket workflows."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Steady-State Operations",
+                            "description": "Execute daily monitoring, incident response, and scheduled releases."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Quarterly Optimization Review",
+                            "description": "Review SLA performance, cost efficiency, and modernization opportunities."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Application Stacks",
+                            "icon": "code_xml",
+                            "items": [
+                                "Angular",
+                                "React",
+                                ".NET",
+                                "Java",
+                                "Node.js",
+                                "Python"
+                            ]
+                        },
+                        {
+                            "category": "APM & ITSM",
+                            "icon": "monitoring",
+                            "items": [
+                                "Application Insights",
+                                "Datadog",
+                                "ServiceNow",
+                                "Jira Service Management"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Reliable Operations",
+                        "title": "Keep Mission-Critical Applications Running at Peak Performance",
+                        "subtitle": "Discuss an SLA-backed Application Management plan tailored to your portfolio."
                     }
                 }
             ]
