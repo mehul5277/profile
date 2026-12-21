@@ -3,6 +3,10 @@ import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
 import { MegaMenuConfig } from '../../metadata/mega-menu.model';
 
+export interface MegaMenuHoverConfig extends MegaMenuConfig {
+  onHover?: boolean;
+}
+
 @Component({
   selector: 'app-mega-menu',
   standalone: true,
@@ -14,9 +18,13 @@ export class MegaMenuComponent implements OnDestroy {
   private readonly elementRef = inject(ElementRef<HTMLElement>);
   private leaveTimer: ReturnType<typeof setTimeout> | null = null;
 
-  @Input({ required: true }) config!: MegaMenuConfig;
+  @Input({ required: true }) config!: MegaMenuHoverConfig;
 
   isOpen = false;
+
+  get allowHover(): boolean {
+    return this.config?.onHover ?? true;
+  }
 
   get hasCallout(): boolean {
     return Boolean(this.config?.callout);
@@ -42,11 +50,17 @@ export class MegaMenuComponent implements OnDestroy {
   }
 
   onMouseEnter(): void {
+    if (!this.allowHover) {
+      return;
+    }
     this.clearLeaveTimer();
     this.isOpen = true;
   }
 
   onMouseLeave(): void {
+    if (!this.allowHover) {
+      return;
+    }
     this.clearLeaveTimer();
     this.leaveTimer = setTimeout(() => {
       this.isOpen = false;

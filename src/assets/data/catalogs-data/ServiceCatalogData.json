@@ -628,15 +628,128 @@
             "slug": "ai-automation",
             "icon": "neurology",
             "title": "AI & Automation",
-            "shortDescription": "Eliminate operational bottlenecks with autonomous AI agents, enterprise RAG pipelines, intelligent automation, and predictive ML models.",
+            "shortDescription": "Eliminate operational bottlenecks with responsible AI consulting, autonomous agents, AIOps, AI governance, and custom machine learning.",
             "heroTitle": "Autonomous AI & Intelligent Automation at Scale",
-            "heroSubtitle": "Move beyond manual workflows with production-grade GenAI agents, governed RAG knowledge systems, intelligent process automation, and predictive machine learning.",
+            "heroSubtitle": "Move beyond manual workflows with production-grade GenAI agents, governed AI frameworks, predictive AIOps, and custom machine learning models.",
             "services": [
+                {
+                    "slug": "responsible-ai-consulting",
+                    "icon": "verified_user",
+                    "title": "Responsible AI Consulting",
+                    "shortDescription": "Safe adoption guardrails & human-in-the-loop design.",
+                    "heroTitle": "Responsible AI Consulting & Safe Adoption Guardrails",
+                    "heroSubtitle": "Operationalize AI with confidence using human-in-the-loop workflows, bias mitigation, explainability frameworks, and real-time safety guardrails.",
+                    "architectureLayers": [
+                        {
+                            "tag": "Human-in-the-Loop & UX",
+                            "items": "Confidence Thresholds · Approval Queues · Explainable Citations"
+                        },
+                        {
+                            "tag": "Runtime Safety Guardrails",
+                            "items": "PII Redaction · Hallucination Checks · Prompt Injection Defense",
+                            "featured": true
+                        },
+                        {
+                            "tag": "Fairness & Model Telemetry",
+                            "items": "Bias Audits · Drift Detection · Transparent Decision Logs"
+                        }
+                    ],
+                    "capabilities": [
+                        {
+                            "icon": "supervisor_account",
+                            "title": "Human-in-the-Loop (HITL) Workflow Design",
+                            "description": "Calibrate autonomy levels so low-confidence or high-impact AI actions automatically route to human reviewers.",
+                            "highlights": [
+                                "Confidence-Based Escalation",
+                                "Reviewer Feedback Loops",
+                                "Full Decision Traceability"
+                            ]
+                        },
+                        {
+                            "icon": "shield_lock",
+                            "title": "Runtime Guardrails & Privacy Protection",
+                            "description": "Prevent sensitive data leakage, toxicity, and prompt injection across every user and agent interaction.",
+                            "highlights": [
+                                "Real-Time PII / PHI Masking",
+                                "Topic & Policy Filtering",
+                                "Zero-Data-Retention APIs"
+                            ]
+                        },
+                        {
+                            "icon": "balance",
+                            "title": "Bias, Fairness & Explainability Audits",
+                            "description": "Evaluate model outputs across demographic and operational segments to ensure equitable, transparent outcomes.",
+                            "highlights": [
+                                "SHAP / Feature Attribution",
+                                "Fairness Benchmarking",
+                                "Model Cards & Documentation"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "AI Risk & Impact Assessment",
+                            "description": "Classify AI use cases by risk tier, privacy sensitivity, and business impact."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Guardrail & HITL Architecture",
+                            "description": "Design safety filters, fallback rules, and human approval checkpoints."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Red-Teaming & Bias Validation",
+                            "description": "Stress-test prompts and models against adversarial inputs and edge cases."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Continuous Trust Monitoring",
+                            "description": "Track safety triggers, override rates, and model drift in production."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Guardrails & Safety",
+                            "icon": "security",
+                            "items": [
+                                "Azure AI Content Safety",
+                                "NVIDIA NeMo Guardrails",
+                                "Guardrails AI",
+                                "Presidio PII"
+                            ]
+                        },
+                        {
+                            "category": "Explainability & Evals",
+                            "icon": "analytics",
+                            "items": [
+                                "SHAP",
+                                "Fairlearn",
+                                "Arize Phoenix",
+                                "RAGAS"
+                            ]
+                        },
+                        {
+                            "category": "Frameworks & Standards",
+                            "icon": "verified_user",
+                            "items": [
+                                "NIST AI RMF",
+                                "ISO/IEC 42001",
+                                "OWASP LLM Top 10"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Adopt AI Safely",
+                        "title": "Build Trustworthy, Human-Centered AI Systems",
+                        "subtitle": "Schedule a Responsible AI readiness workshop with our advisory and engineering leads."
+                    }
+                },
                 {
                     "slug": "genai-autonomous-agents",
                     "icon": "smart_toy",
-                    "title": "GenAI & Autonomous Agents Services",
-                    "shortDescription": "Task-driven autonomous agents, multi-step workflow orchestration & enterprise copilots.",
+                    "title": "GenAI and Autonomous Agents Services",
+                    "shortDescription": "Task-driven agents, RAG pipelines & workflow automation.",
                     "heroTitle": "GenAI & Autonomous Agent Engineering",
                     "heroSubtitle": "Design and deploy intelligent agents that reason, plan, and execute complex multi-step workflows securely across your enterprise systems.",
                     "architectureLayers": [
@@ -666,6 +779,16 @@
                             ]
                         },
                         {
+                            "icon": "manage_search",
+                            "title": "Enterprise RAG Knowledge Pipelines",
+                            "description": "Ground LLM responses in proprietary documents with permission-trimmed search and inline citations.",
+                            "highlights": [
+                                "Hybrid Semantic + BM25 Search",
+                                "Entra ID / ACL Permission Sync",
+                                "Hallucination Guardrails"
+                            ]
+                        },
+                        {
                             "icon": "forum",
                             "title": "Custom Enterprise Copilots",
                             "description": "Embed context-aware conversational assistants directly inside internal portals and customer apps.",
@@ -673,16 +796,6 @@
                                 "Role-Aware Action Execution",
                                 "Streaming UI Experiences",
                                 "Latency & Token Optimization"
-                            ]
-                        },
-                        {
-                            "icon": "hub",
-                            "title": "Multi-Agent Orchestration",
-                            "description": "Coordinate specialized supervisor and worker agents across complex cross-departmental pipelines.",
-                            "highlights": [
-                                "Deterministic State Graphs",
-                                "Fallback & Retry Policies",
-                                "API & Webhook Connectors"
                             ]
                         }
                     ],
@@ -757,391 +870,199 @@
                     }
                 },
                 {
-                    "slug": "enterprise-rag-knowledge-systems",
-                    "icon": "manage_search",
-                    "title": "Enterprise RAG & Knowledge Systems",
-                    "shortDescription": "Secure retrieval-augmented generation grounded in your proprietary documents with verifiable citations.",
-                    "heroTitle": "Governed Enterprise RAG & Knowledge Intelligence",
-                    "heroSubtitle": "Unlock institutional knowledge across PDFs, wikis, databases, and SharePoint with permission-aware semantic search and zero-hallucination citations.",
+                    "slug": "aiops-autonomous-operations",
+                    "icon": "monitoring",
+                    "title": "AIOps Autonomous Operations",
+                    "shortDescription": "Predictive incident triage & self-healing ops.",
+                    "heroTitle": "AIOps & Autonomous IT Operations",
+                    "heroSubtitle": "Cut alert fatigue and mean-time-to-resolution (MTTR) with ML-driven log correlation, anomaly prediction, and automated self-healing runbooks.",
+                    "architectureLayers": [
+                        {
+                            "tag": "Autonomous Remediation",
+                            "items": "Self-Healing Runbooks · Auto-Scaling · ITSM Ticket Sync"
+                        },
+                        {
+                            "tag": "AIOps Correlation Engine",
+                            "items": "Event Deduplication · Root-Cause Topology · Anomaly ML",
+                            "featured": true
+                        },
+                        {
+                            "tag": "Unified Telemetry Fabric",
+                            "items": "OpenTelemetry · Logs · Metrics · Distributed Traces"
+                        }
+                    ],
                     "capabilities": [
                         {
-                            "icon": "manage_search",
-                            "title": "Hybrid Semantic & Keyword Search",
-                            "description": "Combine vector embeddings with lexical search and rerankers for high-precision retrieval.",
+                            "icon": "hub",
+                            "title": "Intelligent Alert Noise Reduction",
+                            "description": "Correlate thousands of noisy infrastructure and APM alerts into single, actionable root-cause incidents.",
                             "highlights": [
-                                "Multi-Modal Document Parsing",
-                                "Semantic Chunking Strategies",
-                                "Cross-Encoder Reranking"
+                                "80%+ Alert Noise Suppression",
+                                "Topology-Aware Correlation",
+                                "Automated Priority Scoring"
                             ]
                         },
                         {
-                            "icon": "lock_person",
-                            "title": "Document-Level Access Control",
-                            "description": "Enforce existing Entra ID, SharePoint, and database permissions on every retrieved chunk.",
+                            "icon": "autorenew",
+                            "title": "Self-Healing Remediation Runbooks",
+                            "description": "Trigger safe, auditable automated fixes for known failure modes—restarting pods, clearing queues, or scaling nodes.",
                             "highlights": [
-                                "Identity-Trimmed Search",
-                                "PII Redaction Pipelines",
-                                "Private VPC Deployment"
+                                "Event-Driven Runbook Triggers",
+                                "Approval Gates for Prod Changes",
+                                "ServiceNow / Jira Integration"
+                            ]
+                        },
+                        {
+                            "icon": "trending_up",
+                            "title": "Predictive Capacity & Outage Prevention",
+                            "description": "Detect memory leaks, disk saturation, and latency degradation trends hours before SLA breaches occur.",
+                            "highlights": [
+                                "Dynamic Anomaly Baselines",
+                                "Proactive Capacity Forecasting",
+                                "SLO Burn-Rate Alerts"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Observability & Incident Audit",
+                            "description": "Analyze historical P1/P2 incidents, MTTR bottlenecks, and telemetry gaps."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Telemetry Unification",
+                            "description": "Normalize logs, metrics, and traces with OpenTelemetry and service maps."
+                        },
+                        {
+                            "step": "03",
+                            "title": "Correlation & Runbook Build",
+                            "description": "Train anomaly detectors and wire automated remediation workflows."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Autonomous Ops Tuning",
+                            "description": "Continuously refine precision and expand self-healing coverage."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "Observability & APM",
+                            "icon": "monitoring",
+                            "items": [
+                                "Datadog",
+                                "Dynatrace",
+                                "Azure Monitor",
+                                "OpenTelemetry",
+                                "Grafana"
+                            ]
+                        },
+                        {
+                            "category": "Automation & ITSM",
+                            "icon": "precision_manufacturing",
+                            "items": [
+                                "ServiceNow",
+                                "PagerDuty",
+                                "Ansible",
+                                "Rundeck"
+                            ]
+                        },
+                        {
+                            "category": "Cloud & Kubernetes",
+                            "icon": "cloud",
+                            "items": [
+                                "Kubernetes (AKS / EKS)",
+                                "Prometheus",
+                                "KEDA",
+                                "Terraform"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Modernize IT Ops",
+                        "title": "Shift from Reactive Firefighting to Self-Healing Operations",
+                        "subtitle": "Connect with our AIOps and SRE specialists to reduce MTTR across your stack."
+                    }
+                },
+                {
+                    "slug": "ai-governance-ethics-compliance",
+                    "icon": "gavel",
+                    "title": "AI Governance, Ethics & Compliance Consulting",
+                    "shortDescription": "Policy alignment, auditability & risk controls.",
+                    "heroTitle": "AI Governance, Ethics & Regulatory Compliance",
+                    "heroSubtitle": "Establish enterprise-wide AI policies, model registries, centralized AI gateways, and audit trails aligned with global AI regulations.",
+                    "architectureLayers": [
+                        {
+                            "tag": "Policy & Regulatory Alignment",
+                            "items": "EU AI Act · NIST AI RMF · ISO/IEC 42001 · Internal Ethics Board"
+                        },
+                        {
+                            "tag": "Centralized AI Control Plane",
+                            "items": "Model Registry · AI Gateway · Usage Quotas · Audit Logs",
+                            "featured": true
+                        },
+                        {
+                            "tag": "Data & Model Lineage",
+                            "items": "Training Data Provenance · Versioning · Compliance Reporting"
+                        }
+                    ],
+                    "capabilities": [
+                        {
+                            "icon": "policy",
+                            "title": "Enterprise AI Policy & Framework Design",
+                            "description": "Define clear acceptable-use policies, risk classification tiers, and approval workflows across business units.",
+                            "highlights": [
+                                "NIST AI RMF & ISO 42001 Mapping",
+                                "EU AI Act & AIDA Readiness",
+                                "AI Governance Operating Model"
+                            ]
+                        },
+                        {
+                            "icon": "admin_panel_settings",
+                            "title": "Centralized AI Gateway & Inventory",
+                            "description": "Eliminate shadow AI with a unified model catalog, API key governance, and departmental FinOps controls.",
+                            "highlights": [
+                                "Approved Model Catalog",
+                                "Token Quotas & Chargeback",
+                                "Complete Prompt/Response Audit"
                             ]
                         },
                         {
                             "icon": "fact_check",
-                            "title": "Citation & Groundedness Verification",
-                            "description": "Eliminate guesswork with clickable source passages and automated faithfulness scoring.",
+                            "title": "Continuous Compliance & Audit Readiness",
+                            "description": "Maintain immutable lineage across training datasets, model versions, evaluation runs, and human sign-offs.",
                             "highlights": [
-                                "Paragraph-Level Citations",
-                                "Automated Retrieval Evals",
-                                "Zero-Data-Retention APIs"
+                                "Automated Compliance Evidence",
+                                "Vendor AI Risk Assessments",
+                                "Periodic Governance Audits"
                             ]
                         }
                     ],
                     "deliveryPhases": [
                         {
                             "step": "01",
-                            "title": "Corpus & Security Audit",
-                            "description": "Map document repositories, formats, update frequencies, and ACL rules."
+                            "title": "AI Inventory & Gap Analysis",
+                            "description": "Catalog active AI/ML models, shadow tools, and regulatory obligations."
                         },
                         {
                             "step": "02",
-                            "title": "Ingestion & Indexing Pipeline",
-                            "description": "Build automated parsing, embedding, and incremental sync workflows."
+                            "title": "Governance Charter & Controls",
+                            "description": "Establish risk tiers, review gates, and ethical AI principles."
                         },
                         {
                             "step": "03",
-                            "title": "Retrieval & Answer Tuning",
-                            "description": "Benchmark recall@k, citation accuracy, and response latency."
+                            "title": "Gateway & Registry Rollout",
+                            "description": "Implement centralized model routing, logging, and policy enforcement."
                         },
                         {
                             "step": "04",
-                            "title": "Enterprise Rollout",
-                            "description": "Integrate into web portals or Teams/Slack with drift monitoring."
+                            "title": "Ongoing Audit & Reporting",
+                            "description": "Deliver executive risk dashboards and regulatory compliance packs."
                         }
                     ],
                     "techStack": [
                         {
-                            "category": "Vector Databases",
-                            "icon": "database",
-                            "items": [
-                                "Azure AI Search",
-                                "pgvector",
-                                "Qdrant",
-                                "Weaviate"
-                            ]
-                        },
-                        {
-                            "category": "Document Parsing",
-                            "icon": "description",
-                            "items": [
-                                "Azure Document Intelligence",
-                                "Unstructured",
-                                "LlamaParse"
-                            ]
-                        },
-                        {
-                            "category": "Orchestration",
-                            "icon": "schema",
-                            "items": [
-                                "LlamaIndex",
-                                "LangChain",
-                                "Python",
-                                ".NET"
-                            ]
-                        },
-                        {
-                            "category": "Evaluation",
-                            "icon": "analytics",
-                            "items": [
-                                "RAGAS",
-                                "TruLens",
-                                "OpenTelemetry"
-                            ]
-                        }
-                    ],
-                    "cta": {
-                        "eyebrow": "Unlock Enterprise Knowledge",
-                        "title": "Turn Static Documents into Instant, Trusted Answers",
-                        "subtitle": "Connect with our AI architects to design a secure RAG platform."
-                    }
-                },
-                {
-                    "slug": "intelligent-process-automation",
-                    "icon": "precision_manufacturing",
-                    "title": "Intelligent Process Automation (IPA)",
-                    "shortDescription": "AI-powered document extraction, automated approvals & end-to-end workflow orchestration.",
-                    "heroTitle": "Intelligent Process Automation & Document AI",
-                    "heroSubtitle": "Combine AI reasoning, intelligent document processing (IDP), and event-driven APIs to automate high-volume operational workflows.",
-                    "capabilities": [
-                        {
-                            "icon": "document_scanner",
-                            "title": "Intelligent Document Processing (IDP)",
-                            "description": "Extract, classify, and validate structured data from invoices, contracts, claims, and forms.",
-                            "highlights": [
-                                "99%+ Field Extraction Accuracy",
-                                "Layout & Table Understanding",
-                                "Automated ERP Posting"
-                            ]
-                        },
-                        {
-                            "icon": "account_tree",
-                            "title": "End-to-End Workflow Orchestration",
-                            "description": "Replace manual handoffs across email, spreadsheets, and legacy apps with resilient automated flows.",
-                            "highlights": [
-                                "API-First Automation",
-                                "Exception Triage Queues",
-                                "SLA Escalation Rules"
-                            ]
-                        },
-                        {
-                            "icon": "rule",
-                            "title": "AI-Assisted Decision Routing",
-                            "description": "Classify incoming requests, detect anomalies, and route approvals automatically.",
-                            "highlights": [
-                                "Confidence-Based Routing",
-                                "Audit-Ready Decision Logs",
-                                "Continuous Model Feedback"
-                            ]
-                        }
-                    ],
-                    "deliveryPhases": [
-                        {
-                            "step": "01",
-                            "title": "Process Mining & Audit",
-                            "description": "Quantify manual touchpoints, cycle times, and automation ROI."
-                        },
-                        {
-                            "step": "02",
-                            "title": "Workflow & Schema Design",
-                            "description": "Define extraction schemas, validation rules, and exception paths."
-                        },
-                        {
-                            "step": "03",
-                            "title": "Automation & IDP Build",
-                            "description": "Integrate AI extractors, business rules, and downstream ERP/CRM APIs."
-                        },
-                        {
-                            "step": "04",
-                            "title": "Hypercare & Scaling",
-                            "description": "Track straight-through processing (STP) rates and expand to new queues."
-                        }
-                    ],
-                    "techStack": [
-                        {
-                            "category": "Document AI",
-                            "icon": "document_scanner",
-                            "items": [
-                                "Azure AI Document Intelligence",
-                                "AWS Textract",
-                                "Vision LLMs"
-                            ]
-                        },
-                        {
-                            "category": "Workflow & RPA",
-                            "icon": "precision_manufacturing",
-                            "items": [
-                                "Power Automate",
-                                "Temporal",
-                                "UiPath",
-                                "n8n"
-                            ]
-                        },
-                        {
-                            "category": "Integration",
-                            "icon": "hub",
-                            "items": [
-                                "REST / Webhooks",
-                                "Azure Service Bus",
-                                "SAP / Salesforce APIs"
-                            ]
-                        },
-                        {
-                            "category": "Monitoring",
-                            "icon": "monitoring",
-                            "items": [
-                                "Power BI",
-                                "Application Insights",
-                                "OpenTelemetry"
-                            ]
-                        }
-                    ],
-                    "cta": {
-                        "eyebrow": "Automate Operations",
-                        "title": "Eliminate Repetitive Manual Processing Across Your Teams",
-                        "subtitle": "Schedule an automation discovery session to identify quick-win workflows."
-                    }
-                },
-                {
-                    "slug": "predictive-ml-forecasting",
-                    "icon": "trending_up",
-                    "title": "Predictive ML & Forecasting",
-                    "shortDescription": "Demand forecasting, churn prediction, anomaly detection & custom machine learning models.",
-                    "heroTitle": "Predictive Machine Learning & Decision Intelligence",
-                    "heroSubtitle": "Transform historical operational data into accurate demand forecasts, risk scores, and real-time anomaly alerts.",
-                    "capabilities": [
-                        {
-                            "icon": "show_chart",
-                            "title": "Demand, Revenue & Capacity Forecasting",
-                            "description": "Multi-horizon time-series models tailored to seasonality, promotions, and supply constraints.",
-                            "highlights": [
-                                "Multi-Horizon Time-Series",
-                                "What-If Scenario Simulation",
-                                "Automated Retraining"
-                            ]
-                        },
-                        {
-                            "icon": "person_alert",
-                            "title": "Customer Churn & Propensity Scoring",
-                            "description": "Identify at-risk accounts and next-best-action opportunities before revenue is lost.",
-                            "highlights": [
-                                "Feature Store Pipelines",
-                                "Explainable SHAP Insights",
-                                "CRM Score Sync"
-                            ]
-                        },
-                        {
-                            "icon": "warning",
-                            "title": "Real-Time Anomaly & Fraud Detection",
-                            "description": "Detect operational outliers, equipment degradation, and suspicious transactions in milliseconds.",
-                            "highlights": [
-                                "Streaming Inference APIs",
-                                "Low False-Positive Tuning",
-                                "Automated Alerting"
-                            ]
-                        }
-                    ],
-                    "deliveryPhases": [
-                        {
-                            "step": "01",
-                            "title": "Problem Framing & Data Audit",
-                            "description": "Define target KPIs, prediction horizons, and feature availability."
-                        },
-                        {
-                            "step": "02",
-                            "title": "Feature Engineering & Modeling",
-                            "description": "Train, benchmark, and explain candidate ML architectures."
-                        },
-                        {
-                            "step": "03",
-                            "title": "MLOps Pipeline Deployment",
-                            "description": "Package models as scalable batch or real-time REST endpoints."
-                        },
-                        {
-                            "step": "04",
-                            "title": "Drift & Accuracy Governance",
-                            "description": "Monitor data drift, model decay, and automated retraining triggers."
-                        }
-                    ],
-                    "techStack": [
-                        {
-                            "category": "ML & Deep Learning",
-                            "icon": "neurology",
-                            "items": [
-                                "Python",
-                                "PyTorch",
-                                "Scikit-Learn",
-                                "XGBoost",
-                                "LightGBM"
-                            ]
-                        },
-                        {
-                            "category": "MLOps Platforms",
-                            "icon": "settings_suggest",
-                            "items": [
-                                "Azure Machine Learning",
-                                "AWS SageMaker",
-                                "Databricks MLflow"
-                            ]
-                        },
-                        {
-                            "category": "Feature & Data",
-                            "icon": "database",
-                            "items": [
-                                "Snowflake",
-                                "Feast",
-                                "Apache Spark",
-                                "PostgreSQL"
-                            ]
-                        },
-                        {
-                            "category": "Serving",
-                            "icon": "api",
-                            "items": [
-                                "FastAPI",
-                                "ONNX Runtime",
-                                "Kubernetes",
-                                "Docker"
-                            ]
-                        }
-                    ],
-                    "cta": {
-                        "eyebrow": "Predict With Confidence",
-                        "title": "Turn Historical Data into Forward-Looking Advantage",
-                        "subtitle": "Discuss your forecasting or predictive modeling use cases with our ML team."
-                    }
-                },
-                {
-                    "slug": "ai-governance-llmops",
-                    "icon": "admin_panel_settings",
-                    "title": "AI Governance, Security & LLMOps",
-                    "shortDescription": "Model evaluation, guardrails, cost governance & enterprise AI compliance frameworks.",
-                    "heroTitle": "Enterprise AI Governance, Guardrails & LLMOps",
-                    "heroSubtitle": "Scale generative and predictive AI safely across business units with centralized model gateways, automated guardrails, and FinOps cost visibility.",
-                    "capabilities": [
-                        {
-                            "icon": "shield_lock",
-                            "title": "AI Safety Guardrails & PII Protection",
-                            "description": "Inspect prompts and completions in real time to block prompt injection, toxicity, and data leaks.",
-                            "highlights": [
-                                "Real-Time PII Masking",
-                                "Prompt Injection Defense",
-                                "Topic & Policy Filtering"
-                            ]
-                        },
-                        {
-                            "icon": "hub",
-                            "title": "Centralized AI Gateway & Routing",
-                            "description": "Manage model keys, rate limits, fallback providers, and semantic caching from one control plane.",
-                            "highlights": [
-                                "Multi-Model Failover",
-                                "Semantic Response Caching",
-                                "Departmental Token Quotas"
-                            ]
-                        },
-                        {
-                            "icon": "verified",
-                            "title": "Continuous Evals & Audit Readiness",
-                            "description": "Track quality, latency, and regulatory compliance across every model version in production.",
-                            "highlights": [
-                                "Automated Regression Evals",
-                                "EU AI Act & NIST Alignment",
-                                "Full Traceability"
-                            ]
-                        }
-                    ],
-                    "deliveryPhases": [
-                        {
-                            "step": "01",
-                            "title": "AI Risk & Readiness Assessment",
-                            "description": "Review shadow AI usage, data privacy boundaries, and compliance gaps."
-                        },
-                        {
-                            "step": "02",
-                            "title": "AI Gateway & Guardrail Setup",
-                            "description": "Deploy centralized model routing, PII redaction, and quota controls."
-                        },
-                        {
-                            "step": "03",
-                            "title": "Evaluation Harness Integration",
-                            "description": "Automate quality benchmarks on every prompt or model update."
-                        },
-                        {
-                            "step": "04",
-                            "title": "Ongoing LLMOps & FinOps",
-                            "description": "Continuous token cost optimization, drift alerts, and audit reporting."
-                        }
-                    ],
-                    "techStack": [
-                        {
-                            "category": "AI Gateways",
+                            "category": "AI Gateways & Control",
                             "icon": "api",
                             "items": [
                                 "Azure APIM AI Gateway",
@@ -1151,38 +1072,146 @@
                             ]
                         },
                         {
-                            "category": "Guardrails & Safety",
-                            "icon": "security",
+                            "category": "Governance & Catalog",
+                            "icon": "gavel",
                             "items": [
-                                "Azure AI Content Safety",
-                                "NVIDIA NeMo Guardrails",
-                                "Presidio PII"
+                                "Microsoft Purview",
+                                "Databricks Unity Catalog",
+                                "Credo AI",
+                                "IBM watsonx.governance"
                             ]
                         },
                         {
-                            "category": "Observability & Evals",
-                            "icon": "monitoring",
-                            "items": [
-                                "LangSmith",
-                                "Langfuse",
-                                "OpenTelemetry",
-                                "Arize Phoenix"
-                            ]
-                        },
-                        {
-                            "category": "Frameworks",
+                            "category": "Standards",
                             "icon": "verified",
                             "items": [
                                 "NIST AI RMF",
                                 "ISO/IEC 42001",
+                                "EU AI Act",
                                 "SOC 2"
                             ]
                         }
                     ],
                     "cta": {
-                        "eyebrow": "Scale AI Responsibly",
-                        "title": "Establish Guardrails and Visibility Across All AI Workloads",
-                        "subtitle": "Talk to our AI platform leads about deploying an enterprise AI gateway."
+                        "eyebrow": "Govern AI at Scale",
+                        "title": "Accelerate Innovation with Clear AI Guardrails and Compliance",
+                        "subtitle": "Book an AI governance and compliance consultation with JIXO’s advisory team."
+                    }
+                },
+                {
+                    "slug": "ai-and-machine-learning",
+                    "icon": "psychology",
+                    "title": "AI and Machine Learning",
+                    "shortDescription": "Custom predictive models & ML lifecycle engineering.",
+                    "heroTitle": "Custom Machine Learning & MLOps Lifecycle Engineering",
+                    "heroSubtitle": "Build, train, and operationalize bespoke machine learning models for demand forecasting, churn prevention, recommendation engines, and computer vision.",
+                    "architectureLayers": [
+                        {
+                            "tag": "Inference & Decision APIs",
+                            "items": "Real-Time REST / gRPC · Batch Scoring · Embedded Insights"
+                        },
+                        {
+                            "tag": "MLOps & Model Registry",
+                            "items": "Automated Training · CI/CD for ML · Drift Monitoring",
+                            "featured": true
+                        },
+                        {
+                            "tag": "Feature Store & Lakehouse",
+                            "items": "Curated Feature Pipelines · Snowflake · Databricks · Spark"
+                        }
+                    ],
+                    "capabilities": [
+                        {
+                            "icon": "show_chart",
+                            "title": "Predictive Analytics & Forecasting",
+                            "description": "High-accuracy time-series, churn propensity, pricing optimization, and credit/risk scoring models.",
+                            "highlights": [
+                                "Multi-Horizon Forecasting",
+                                "Feature Engineering Pipelines",
+                                "Explainable SHAP Scoring"
+                            ]
+                        },
+                        {
+                            "icon": "visibility",
+                            "title": "Computer Vision & NLP Solutions",
+                            "description": "Custom defect detection, OCR/document classification, and domain-specific entity extraction models.",
+                            "highlights": [
+                                "Visual Quality Inspection",
+                                "Custom Fine-Tuned Transformers",
+                                "Edge & Cloud Deployment"
+                            ]
+                        },
+                        {
+                            "icon": "settings_suggest",
+                            "title": "End-to-End MLOps Engineering",
+                            "description": "Automate model versioning, experiment tracking, shadow deployments, and automated drift retraining.",
+                            "highlights": [
+                                "Reproducible Training Pipelines",
+                                "Data & Concept Drift Alerts",
+                                "Low-Latency Model Serving"
+                            ]
+                        }
+                    ],
+                    "deliveryPhases": [
+                        {
+                            "step": "01",
+                            "title": "Hypothesis & Data Feasibility",
+                            "description": "Define target business KPIs, baseline metrics, and feature readiness."
+                        },
+                        {
+                            "step": "02",
+                            "title": "Feature Store & Model Training",
+                            "description": "Engineer reusable features and benchmark candidate ML architectures."
+                        },
+                        {
+                            "step": "03",
+                            "title": "MLOps CI/CD Deployment",
+                            "description": "Containerize models with automated testing and low-latency endpoints."
+                        },
+                        {
+                            "step": "04",
+                            "title": "Drift & ROI Monitoring",
+                            "description": "Track live prediction accuracy, business lift, and scheduled retraining."
+                        }
+                    ],
+                    "techStack": [
+                        {
+                            "category": "ML & Deep Learning",
+                            "icon": "psychology",
+                            "items": [
+                                "Python",
+                                "PyTorch",
+                                "Scikit-Learn",
+                                "XGBoost",
+                                "LightGBM"
+                            ]
+                        },
+                        {
+                            "category": "MLOps & Platforms",
+                            "icon": "settings_suggest",
+                            "items": [
+                                "Azure Machine Learning",
+                                "AWS SageMaker",
+                                "Databricks MLflow",
+                                "Vertex AI"
+                            ]
+                        },
+                        {
+                            "category": "Data & Serving",
+                            "icon": "database",
+                            "items": [
+                                "Feast",
+                                "Apache Spark",
+                                "FastAPI",
+                                "ONNX Runtime",
+                                "Kubernetes"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "eyebrow": "Operationalize ML",
+                        "title": "Turn Enterprise Data into Predictive Intelligence",
+                        "subtitle": "Discuss your custom machine learning and MLOps roadmap with our data scientists."
                     }
                 }
             ]

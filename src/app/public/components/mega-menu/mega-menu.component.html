@@ -1,5 +1,5 @@
 @if (config) {
-<li class="nav-item dropdown position-static" [class.show]="isOpen" (mouseenter)="onMouseEnter()" (mouseleave)="onMouseLeave()">
+<li class="nav-item dropdown position-static" [class.show]="isOpen" (mouseenter)="allowHover ? onMouseEnter() : null" (mouseleave)="allowHover ? onMouseLeave() : null">
 
     <a class="nav-link dropdown-toggle d-inline-flex align-items-center gap-1" href="javascript:void(0)" role="button" [class.show]="isOpen" [attr.aria-expanded]="isOpen" (click)="toggle($event)">
         @if (config.symbol) {

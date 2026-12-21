@@ -1,6 +1,7 @@
 {
   "label": "Services",
   "_symbol": "design_services",
+  "onHover": true,
   "symbolColor": "#2563eb",
   "columns": 3,
   "groups": [
@@ -59,7 +60,7 @@
         {
           "label": "Responsible AI Consulting",
           "description": "Safe adoption guardrails & human-in-the-loop design",
-          "route": "/services/ai-automation/genai-autonomous-agents",
+          "route": "/services/ai-automation/responsible-ai-consulting",
           "symbol": "verified_user",
           "symbolColor": "#0d9488",
           "symbolBg": "rgba(13, 148, 136, 0.1)"
@@ -76,7 +77,7 @@
         {
           "label": "AIOps Autonomous Operations",
           "description": "Predictive incident triage & self-healing ops",
-          "route": "/services/ai-automation/intelligent-process-automation",
+          "route": "/services/ai-automation/aiops-autonomous-operations",
           "symbol": "monitoring",
           "symbolColor": "#2563eb",
           "symbolBg": "rgba(37, 99, 235, 0.1)"
@@ -84,7 +85,7 @@
         {
           "label": "AI Governance, Ethics & Compliance Consulting",
           "description": "Policy alignment, auditability & risk controls",
-          "route": "/services/ai-automation/ai-governance-llmops",
+          "route": "/services/ai-automation/ai-governance-ethics-compliance",
           "symbol": "gavel",
           "symbolColor": "#b45309",
           "symbolBg": "rgba(180, 83, 9, 0.1)"
@@ -92,7 +93,7 @@
         {
           "label": "AI and Machine Learning",
           "description": "Custom predictive models & ML lifecycle engineering",
-          "route": "/services/ai-automation/predictive-ml-forecasting",
+          "route": "/services/ai-automation/ai-and-machine-learning",
           "symbol": "psychology",
           "symbolColor": "#9333ea",
           "symbolBg": "rgba(147, 51, 234, 0.1)"
