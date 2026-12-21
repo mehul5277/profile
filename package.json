@@ -2,9 +2,11 @@
   "name": "profile",
   "version": "0.0.0",
   "scripts": {
+    "prebuild": "node set-build-info.js",
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
+    "prestart": "node set-build-info.js",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
