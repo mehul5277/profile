@@ -11,5 +11,5 @@ import { DatePipe } from '@angular/common';
 })
 export class FooterComponent {
   linkedIn = `https://linkedin.com/in/mehul4ca`;
-  buildTime = BUILD_INFO.timestamp;
+  buildInfo = BUILD_INFO;
 }

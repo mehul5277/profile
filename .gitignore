@@ -10,6 +10,7 @@
 /node_modules
 npm-debug.log
 yarn-error.log
+src/environments/build-info.ts
 
 # IDEs and editors
 .idea/
