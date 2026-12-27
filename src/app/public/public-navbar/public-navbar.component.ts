@@ -73,19 +73,19 @@ export class PublicNavbarComponent implements OnInit {
   private readonly catalogService = inject(MegaMenuCatalogService);
 
   readonly servicesConfig = toSignal(
-    this.catalogService.loadCatalog('/assets/data/catalogs/services-catalog.json')
+    this.catalogService.loadCatalog('assets/data/catalogs/services-catalog.json')
   );
 
   readonly solutionsConfig = toSignal(
-    this.catalogService.loadCatalog('/assets/data/catalogs/solutions-catalog.json')
+    this.catalogService.loadCatalog('assets/data/catalogs/solutions-catalog.json')
   );
 
   readonly industriesConfig = toSignal(
-    this.catalogService.loadCatalog('/assets/data/catalogs/industries-catalog.json')
+    this.catalogService.loadCatalog('assets/data/catalogs/industries-catalog.json')
   );
 
   readonly companyConfig = toSignal(
-    this.catalogService.loadCatalog('/assets/data/catalogs/company-catalog.json')
+    this.catalogService.loadCatalog('assets/data/catalogs/company-catalog.json')
   );
 
   readonly selectCategory = (categoryName: string) => {
