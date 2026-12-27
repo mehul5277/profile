@@ -1,0 +1,1 @@
+import{a as e}from"./chunk-NGGG3C4L.js";import{m as r}from"./chunk-RT2JQ3SG.js";import{_ as t}from"./chunk-IQIQH4VY.js";var m=(i,o)=>t(e).isLoggedIn()?!0:(t(r).navigate(["auth","sign-in"]),!1);export{m as a};

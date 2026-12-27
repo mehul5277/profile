@@ -1,0 +1,317 @@
+{
+  "label": "Services",
+  "_symbol": "design_services",
+  "onHover": true,
+  "symbolColor": "#2563eb",
+  "columns": 3,
+  "groups": [
+    {
+      "title": "Digital Engineering",
+      "symbol": "code",
+      "symbolColor": "#2563eb",
+      "items": [
+        {
+          "label": "API & Application Development",
+          "description": "Scalable APIs, microservices & custom web apps",
+          "route": "/services/digital-engineering/api-application-development",
+          "symbol": "api",
+          "symbolColor": "#2563eb",
+          "symbolBg": "rgba(37, 99, 235, 0.1)"
+        },
+        {
+          "label": "Cyber Security",
+          "description": "Threat defense, zero-trust & security posture",
+          "route": "/services/digital-engineering/cyber-security",
+          "symbol": "security",
+          "symbolColor": "#dc2626",
+          "symbolBg": "rgba(220, 38, 38, 0.1)"
+        },
+        {
+          "label": "Product Engineering Services",
+          "description": "End-to-end product build, launch & iteration",
+          "route": "/services/digital-engineering/product-engineering",
+          "symbol": "engineering",
+          "symbolColor": "#1d4ed8",
+          "symbolBg": "rgba(29, 78, 216, 0.1)"
+        },
+        {
+          "label": "Quality Engineering & Automation",
+          "description": "Automated testing, CI/CD gates & release reliability",
+          "route": "/services/digital-engineering/quality-engineering-automation",
+          "symbol": "fact_check",
+          "symbolColor": "#059669",
+          "symbolBg": "rgba(5, 150, 105, 0.1)"
+        },
+        {
+          "label": "UI/UX Engineering & Modernization",
+          "description": "Design systems, accessible interfaces & legacy upgrades",
+          "route": "/services/digital-engineering/ui-ux-engineering-modernization",
+          "symbol": "design_services",
+          "symbolColor": "#7c3aed",
+          "symbolBg": "rgba(124, 58, 237, 0.1)"
+        }
+      ]
+    },
+    {
+      "title": "AI & Automation",
+      "symbol": "neurology",
+      "symbolColor": "#7c3aed",
+      "items": [
+        {
+          "label": "Responsible AI Consulting",
+          "description": "Safe adoption guardrails & human-in-the-loop design",
+          "route": "/services/ai-automation/responsible-ai-consulting",
+          "symbol": "verified_user",
+          "symbolColor": "#0d9488",
+          "symbolBg": "rgba(13, 148, 136, 0.1)"
+        },
+        {
+          "label": "GenAI and Autonomous Agents Services",
+          "description": "Task-driven agents, RAG pipelines & workflow automation",
+          "route": "/services/ai-automation/genai-autonomous-agents",
+          "symbol": "smart_toy",
+          "symbolColor": "#7c3aed",
+          "symbolBg": "rgba(124, 58, 237, 0.1)",
+          "badge": "New"
+        },
+        {
+          "label": "AIOps Autonomous Operations",
+          "description": "Predictive incident triage & self-healing ops",
+          "route": "/services/ai-automation/aiops-autonomous-operations",
+          "symbol": "monitoring",
+          "symbolColor": "#2563eb",
+          "symbolBg": "rgba(37, 99, 235, 0.1)"
+        },
+        {
+          "label": "AI Governance, Ethics & Compliance Consulting",
+          "description": "Policy alignment, auditability & risk controls",
+          "route": "/services/ai-automation/ai-governance-ethics-compliance",
+          "symbol": "gavel",
+          "symbolColor": "#b45309",
+          "symbolBg": "rgba(180, 83, 9, 0.1)"
+        },
+        {
+          "label": "AI and Machine Learning",
+          "description": "Custom predictive models & ML lifecycle engineering",
+          "route": "/services/ai-automation/ai-and-machine-learning",
+          "symbol": "psychology",
+          "symbolColor": "#9333ea",
+          "symbolBg": "rgba(147, 51, 234, 0.1)"
+        }
+      ]
+    },
+    {
+      "title": "Data",
+      "symbol": "database",
+      "symbolColor": "#0284c7",
+      "items": [
+        {
+          "label": "Data Strategy & Analytics",
+          "description": "Roadmaps, KPIs & decision-ready insights",
+          "route": "/services/data/strategy-analytics",
+          "symbol": "query_stats",
+          "symbolColor": "#0284c7",
+          "symbolBg": "rgba(2, 132, 199, 0.1)"
+        },
+        {
+          "label": "Data Engineering",
+          "description": "ETL/ELT pipelines, lakehouses & data integration",
+          "route": "/services/data/data-engineering",
+          "symbol": "schema",
+          "symbolColor": "#2563eb",
+          "symbolBg": "rgba(37, 99, 235, 0.1)"
+        },
+        {
+          "label": "Advanced Analytics & Business Intelligence",
+          "description": "Interactive dashboards, forecasting & reporting",
+          "route": "/services/data/advanced-analytics-bi",
+          "symbol": "analytics",
+          "symbolColor": "#0d9488",
+          "symbolBg": "rgba(13, 148, 136, 0.1)"
+        },
+        {
+          "label": "Data Governance & Compliance",
+          "description": "Lineage, quality rules, access & privacy controls",
+          "route": "/services/data/data-governance-quality",
+          "symbol": "policy",
+          "symbolColor": "#4f46e5",
+          "symbolBg": "rgba(79, 70, 229, 0.1)"
+        }
+      ]
+    },
+    {
+      "title": "Business Process Operations",
+      "symbol": "business_center",
+      "symbolColor": "#0d9488",
+      "items": [
+        {
+          "label": "Professional Services",
+          "description": "Dedicated specialists & operational delivery pods",
+          "route": "/services/business-services/professional-services",
+          "symbol": "support_agent",
+          "symbolColor": "#0d9488",
+          "symbolBg": "rgba(13, 148, 136, 0.1)"
+        }
+      ]
+    },
+    {
+      "title": "AWS",
+      "symbol": "cloud_queue",
+      "symbolColor": "#d97706",
+      "items": [
+        {
+          "label": "Cloud Migration",
+          "description": "Lift-and-shift & re-platforming to AWS",
+          "route": "/services/cloud/aws-migration",
+          "symbol": "move_up",
+          "symbolColor": "#d97706",
+          "symbolBg": "rgba(217, 119, 6, 0.1)"
+        },
+        {
+          "label": "AWS Managed Services",
+          "description": "24/7 monitoring, patching & cost optimization",
+          "route": "/services/cloud/aws-managed",
+          "symbol": "admin_panel_settings",
+          "symbolColor": "#ea580c",
+          "symbolBg": "rgba(234, 88, 12, 0.1)"
+        },
+        {
+          "label": "Data Engineering & Analytics",
+          "description": "AWS data lakes, warehousing & streaming analytics",
+          "route": "/services/cloud/aws-data",
+          "symbol": "insights",
+          "symbolColor": "#0284c7",
+          "symbolBg": "rgba(2, 132, 199, 0.1)"
+        },
+        {
+          "label": "DevOps Automation",
+          "description": "Infrastructure as code & automated delivery",
+          "route": "/services/cloud/aws-devops",
+          "symbol": "sync",
+          "symbolColor": "#2563eb",
+          "symbolBg": "rgba(37, 99, 235, 0.1)"
+        },
+        {
+          "label": "Well-Architected Review",
+          "description": "Resilience, security, cost & performance audits",
+          "route": "/services/cloud/aws-well-architected",
+          "symbol": "architecture",
+          "symbolColor": "#16a34a",
+          "symbolBg": "rgba(22, 163, 74, 0.1)"
+        },
+        {
+          "label": "Cloud Security",
+          "description": "IAM hardening, encryption & compliance guardrails",
+          "route": "/services/cloud/aws-security",
+          "symbol": "shield",
+          "symbolColor": "#dc2626",
+          "symbolBg": "rgba(220, 38, 38, 0.1)"
+        },
+        {
+          "label": "Serverless Computing",
+          "description": "Event-driven functions & auto-scaling workloads",
+          "route": "/services/cloud/aws-serverless",
+          "symbol": "bolt",
+          "symbolColor": "#eab308",
+          "symbolBg": "rgba(234, 179, 8, 0.14)"
+        },
+        {
+          "label": "AWS AI",
+          "description": "Managed foundation models & intelligent services",
+          "route": "/services/cloud/aws-ai",
+          "symbol": "auto_awesome",
+          "symbolColor": "#7c3aed",
+          "symbolBg": "rgba(124, 58, 237, 0.1)"
+        },
+        {
+          "label": "Small and Medium Business Services",
+          "description": "Right-sized cloud setups for growing teams",
+          "route": "/services/cloud/aws-smb",
+          "symbol": "storefront",
+          "symbolColor": "#0d9488",
+          "symbolBg": "rgba(13, 148, 136, 0.1)"
+        },
+        {
+          "label": "Amazon EC2",
+          "description": "Compute instance sizing, tuning & lifecycle ops",
+          "route": "/services/cloud/aws-ec2",
+          "symbol": "dns",
+          "symbolColor": "#d97706",
+          "symbolBg": "rgba(217, 119, 6, 0.1)"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft",
+      "symbol": "grid_view",
+      "symbolColor": "#2563eb",
+      "items": [
+        {
+          "label": "Microsoft 365 Services",
+          "description": "Modern workplace rollout, security & collaboration",
+          "route": "/services/cloud/m365",
+          "symbol": "apps",
+          "symbolColor": "#2563eb",
+          "symbolBg": "rgba(37, 99, 235, 0.1)"
+        },
+        {
+          "label": "Microsoft Dynamics 365 Services",
+          "description": "CRM & ERP customization and integration",
+          "route": "/services/cloud/dynamics-365",
+          "symbol": "hub",
+          "symbolColor": "#4f46e5",
+          "symbolBg": "rgba(79, 70, 229, 0.1)"
+        },
+        {
+          "label": "Power Platform Services",
+          "description": "Power Apps, Power Automate & Power BI solutions",
+          "route": "/services/cloud/power-platform",
+          "symbol": "electric_bolt",
+          "symbolColor": "#9333ea",
+          "symbolBg": "rgba(147, 51, 234, 0.1)"
+        },
+        {
+          "label": "Azure Services",
+          "description": "Cloud infrastructure, networking & identity on Azure",
+          "route": "/services/cloud/azure",
+          "symbol": "cloud_done",
+          "symbolColor": "#0284c7",
+          "symbolBg": "rgba(2, 132, 199, 0.1)"
+        },
+        {
+          "label": "Copilot & Copilot Studio Services",
+          "description": "Custom copilots, connectors & enterprise AI assistants",
+          "route": "/services/ai-automation/copilot-studio",
+          "symbol": "forum",
+          "symbolColor": "#0d9488",
+          "symbolBg": "rgba(13, 148, 136, 0.1)"
+        }
+      ]
+    },
+    {
+      "title": "Cloud",
+      "symbol": "cloud",
+      "symbolColor": "#0284c7",
+      "items": [
+        {
+          "label": "Managed Cloud Services",
+          "description": "Multi-cloud reliability, observability & support",
+          "route": "/services/cloud/managed-cloud",
+          "symbol": "cloud_sync",
+          "symbolColor": "#0284c7",
+          "symbolBg": "rgba(2, 132, 199, 0.1)"
+        }
+      ]
+    }
+  ],
+  "callout": {
+    "badge": "Enterprise Advisory",
+    "symbol": "auto_awesome",
+    "symbolColor": "#2563eb",
+    "title": "Need a tailored engineering & cloud roadmap?",
+    "description": "Combine AI automation, cloud architecture, and digital product engineering with a dedicated JIXO solutions team.",
+    "ctaLabel": "Explore Solutions & Consultation",
+    "ctaRoute": "/contact",
+    "ctaSymbol": "arrow_forward"
+  }
+}

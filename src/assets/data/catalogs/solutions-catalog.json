@@ -73,7 +73,7 @@
         {
           "label": "Stamp Logo",
           "description": "Verified brand marks & seal assets",
-          "route": "/solutions/stamp-logo",
+          "route": "/stamp",
           "symbol": "award_star",
           "symbolColor": "#16a34a",
           "symbolBg": "rgba(22, 163, 74, 0.1)"
